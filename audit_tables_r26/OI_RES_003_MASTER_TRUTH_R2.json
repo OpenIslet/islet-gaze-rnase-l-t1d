@@ -1,0 +1,2237 @@
+{
+  "schema_version": "OI_RES_003_MASTER_TRUTH_R2",
+  "generated_programmatically": true,
+  "independent_native_drs_6study": {
+    "primary_biosample_runs": 26,
+    "total_reads_primary": 88020260,
+    "total_mapped_sense_primary": 30787011,
+    "by_group": {
+      "uninfected_ctrl": {
+        "study": "SRP573807_HEK293",
+        "runs": 3,
+        "total_reads": 8977998,
+        "mapped_sense": 3734798,
+        "pos_targets_plus": 0,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 171,
+            "AB": 146846,
+            "XX": 2116
+          },
+          "all_a14": {
+            "AA": 28,
+            "AB": 135075,
+            "XX": 1232
+          },
+          "all_a15": {
+            "AA": 13,
+            "AB": 2872,
+            "XX": 711
+          },
+          "all_a16": {
+            "AA": 10,
+            "AB": 318,
+            "XX": 551
+          },
+          "all_a20": {
+            "AA": 3,
+            "AB": 2,
+            "XX": 180
+          },
+          "cds_clean_a12": {
+            "AA": 0,
+            "AB": 40,
+            "XX": 1231
+          },
+          "cds_clean_a14": {
+            "AA": 0,
+            "AB": 39,
+            "XX": 777
+          },
+          "cds_clean_a15": {
+            "AA": 0,
+            "AB": 25,
+            "XX": 420
+          },
+          "cds_clean_a16": {
+            "AA": 0,
+            "AB": 4,
+            "XX": 327
+          },
+          "cds_clean_a20": {
+            "AA": 0,
+            "AB": 1,
+            "XX": 90
+          }
+        }
+      },
+      "adar1_ko": {
+        "study": "SRP573807_HEK293",
+        "runs": 2,
+        "total_reads": 8486851,
+        "mapped_sense": 3456258,
+        "pos_targets_plus": 0,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 199,
+            "AB": 108703,
+            "XX": 1969
+          },
+          "all_a14": {
+            "AA": 30,
+            "AB": 99405,
+            "XX": 1175
+          },
+          "all_a15": {
+            "AA": 12,
+            "AB": 2038,
+            "XX": 694
+          },
+          "all_a16": {
+            "AA": 8,
+            "AB": 281,
+            "XX": 539
+          },
+          "all_a20": {
+            "AA": 2,
+            "AB": 0,
+            "XX": 147
+          },
+          "cds_clean_a12": {
+            "AA": 4,
+            "AB": 10,
+            "XX": 986
+          },
+          "cds_clean_a14": {
+            "AA": 1,
+            "AB": 8,
+            "XX": 661
+          },
+          "cds_clean_a15": {
+            "AA": 0,
+            "AB": 8,
+            "XX": 313
+          },
+          "cds_clean_a16": {
+            "AA": 0,
+            "AB": 1,
+            "XX": 251
+          },
+          "cds_clean_a20": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 60
+          }
+        }
+      },
+      "sars2_a549": {
+        "study": "ERP125915_NYU",
+        "runs": 4,
+        "total_reads": 1278532,
+        "mapped_sense": 155366,
+        "pos_targets_plus": 2,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 6,
+            "AB": 660,
+            "XX": 43
+          },
+          "all_a14": {
+            "AA": 6,
+            "AB": 557,
+            "XX": 22
+          },
+          "all_a15": {
+            "AA": 4,
+            "AB": 26,
+            "XX": 4
+          },
+          "all_a16": {
+            "AA": 2,
+            "AB": 4,
+            "XX": 2
+          },
+          "all_a20": {
+            "AA": 0,
+            "AB": 1,
+            "XX": 0
+          },
+          "cds_clean_a12": {
+            "AA": 6,
+            "AB": 5,
+            "XX": 27
+          },
+          "cds_clean_a14": {
+            "AA": 6,
+            "AB": 5,
+            "XX": 19
+          },
+          "cds_clean_a15": {
+            "AA": 4,
+            "AB": 4,
+            "XX": 1
+          },
+          "cds_clean_a16": {
+            "AA": 2,
+            "AB": 4,
+            "XX": 0
+          },
+          "cds_clean_a20": {
+            "AA": 0,
+            "AB": 1,
+            "XX": 0
+          }
+        }
+      },
+      "oc43_ns2_mrc5": {
+        "study": "ERP125915_NYU",
+        "runs": 2,
+        "total_reads": 1030409,
+        "mapped_sense": 221980,
+        "pos_targets_plus": 0,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 2,
+            "AB": 7,
+            "XX": 93
+          },
+          "all_a14": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 72
+          },
+          "all_a15": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 13
+          },
+          "all_a16": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 9
+          },
+          "all_a20": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 3
+          },
+          "cds_clean_a12": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 71
+          },
+          "cds_clean_a14": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 59
+          },
+          "cds_clean_a15": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 7
+          },
+          "cds_clean_a16": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 4
+          },
+          "cds_clean_a20": {
+            "AA": 0,
+            "AB": 0,
+            "XX": 1
+          }
+        }
+      },
+      "h1n1_3h": {
+        "study": "GSE308596_A549_H1N1",
+        "runs": 2,
+        "total_reads": 8791664,
+        "mapped_sense": 3771536,
+        "pos_targets_plus": 1,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 32,
+            "AB": 42961,
+            "XX": 1707
+          },
+          "all_a14": {
+            "AA": 17,
+            "AB": 34167,
+            "XX": 1439
+          },
+          "all_a15": {
+            "AA": 9,
+            "AB": 1173,
+            "XX": 760
+          },
+          "all_a16": {
+            "AA": 8,
+            "AB": 164,
+            "XX": 684
+          },
+          "all_a20": {
+            "AA": 7,
+            "AB": 25,
+            "XX": 458
+          },
+          "cds_clean_a12": {
+            "AA": 3,
+            "AB": 17,
+            "XX": 1065
+          },
+          "cds_clean_a14": {
+            "AA": 3,
+            "AB": 17,
+            "XX": 960
+          },
+          "cds_clean_a15": {
+            "AA": 3,
+            "AB": 16,
+            "XX": 456
+          },
+          "cds_clean_a16": {
+            "AA": 3,
+            "AB": 16,
+            "XX": 423
+          },
+          "cds_clean_a20": {
+            "AA": 2,
+            "AB": 14,
+            "XX": 238
+          }
+        }
+      },
+      "h1n1_9h": {
+        "study": "GSE308596_A549_H1N1",
+        "runs": 2,
+        "total_reads": 10826480,
+        "mapped_sense": 2958452,
+        "pos_targets_plus": 6,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 24,
+            "AB": 54163,
+            "XX": 1217
+          },
+          "all_a14": {
+            "AA": 18,
+            "AB": 43798,
+            "XX": 1049
+          },
+          "all_a15": {
+            "AA": 14,
+            "AB": 1751,
+            "XX": 665
+          },
+          "all_a16": {
+            "AA": 13,
+            "AB": 158,
+            "XX": 599
+          },
+          "all_a20": {
+            "AA": 11,
+            "AB": 23,
+            "XX": 376
+          },
+          "cds_clean_a12": {
+            "AA": 9,
+            "AB": 22,
+            "XX": 796
+          },
+          "cds_clean_a14": {
+            "AA": 9,
+            "AB": 18,
+            "XX": 694
+          },
+          "cds_clean_a15": {
+            "AA": 9,
+            "AB": 18,
+            "XX": 406
+          },
+          "cds_clean_a16": {
+            "AA": 8,
+            "AB": 18,
+            "XX": 377
+          },
+          "cds_clean_a20": {
+            "AA": 7,
+            "AB": 17,
+            "XX": 215
+          }
+        }
+      },
+      "sars2_caco2_high": {
+        "study": "ERP138297_CaCo2_SARS2",
+        "runs": 1,
+        "total_reads": 3431144,
+        "mapped_sense": 717528,
+        "pos_targets_plus": 9,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 48,
+            "AB": 1741,
+            "XX": 396
+          },
+          "all_a14": {
+            "AA": 17,
+            "AB": 1344,
+            "XX": 299
+          },
+          "all_a15": {
+            "AA": 11,
+            "AB": 209,
+            "XX": 174
+          },
+          "all_a16": {
+            "AA": 10,
+            "AB": 31,
+            "XX": 134
+          },
+          "all_a20": {
+            "AA": 6,
+            "AB": 9,
+            "XX": 58
+          },
+          "cds_clean_a12": {
+            "AA": 21,
+            "AB": 24,
+            "XX": 183
+          },
+          "cds_clean_a14": {
+            "AA": 12,
+            "AB": 21,
+            "XX": 138
+          },
+          "cds_clean_a15": {
+            "AA": 10,
+            "AB": 20,
+            "XX": 35
+          },
+          "cds_clean_a16": {
+            "AA": 10,
+            "AB": 16,
+            "XX": 25
+          },
+          "cds_clean_a20": {
+            "AA": 6,
+            "AB": 9,
+            "XX": 13
+          }
+        }
+      },
+      "sars2_caco2_low": {
+        "study": "ERP138297_CaCo2_SARS2",
+        "runs": 1,
+        "total_reads": 2254273,
+        "mapped_sense": 744714,
+        "pos_targets_plus": 0,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 30,
+            "AB": 3255,
+            "XX": 433
+          },
+          "all_a14": {
+            "AA": 6,
+            "AB": 2678,
+            "XX": 300
+          },
+          "all_a15": {
+            "AA": 3,
+            "AB": 313,
+            "XX": 184
+          },
+          "all_a16": {
+            "AA": 3,
+            "AB": 61,
+            "XX": 144
+          },
+          "all_a20": {
+            "AA": 1,
+            "AB": 2,
+            "XX": 59
+          },
+          "cds_clean_a12": {
+            "AA": 4,
+            "AB": 6,
+            "XX": 203
+          },
+          "cds_clean_a14": {
+            "AA": 1,
+            "AB": 5,
+            "XX": 146
+          },
+          "cds_clean_a15": {
+            "AA": 1,
+            "AB": 4,
+            "XX": 63
+          },
+          "cds_clean_a16": {
+            "AA": 1,
+            "AB": 4,
+            "XX": 49
+          },
+          "cds_clean_a20": {
+            "AA": 1,
+            "AB": 1,
+            "XX": 18
+          }
+        }
+      },
+      "a549_mock": {
+        "study": "A549_NORMOXIA_MOCK",
+        "runs": 3,
+        "total_reads": 15685641,
+        "mapped_sense": 5787391,
+        "pos_targets_plus": 13,
+        "neg_targets_plus": 0,
+        "metrics": {
+          "all_a12": {
+            "AA": 142,
+            "AB": 260784,
+            "XX": 5894
+          },
+          "all_a14": {
+            "AA": 76,
+            "AB": 234711,
+            "XX": 5210
+          },
+          "all_a15": {
+            "AA": 53,
+            "AB": 2516,
+            "XX": 2178
+          },
+          "all_a16": {
+            "AA": 48,
+            "AB": 666,
+            "XX": 2010
+          },
+          "all_a20": {
+            "AA": 41,
+            "AB": 270,
+            "XX": 1736
+          },
+          "cds_clean_a12": {
+            "AA": 30,
+            "AB": 243,
+            "XX": 4280
+          },
+          "cds_clean_a14": {
+            "AA": 30,
+            "AB": 238,
+            "XX": 4056
+          },
+          "cds_clean_a15": {
+            "AA": 30,
+            "AB": 237,
+            "XX": 1398
+          },
+          "cds_clean_a16": {
+            "AA": 30,
+            "AB": 213,
+            "XX": 1341
+          },
+          "cds_clean_a20": {
+            "AA": 30,
+            "AB": 195,
+            "XX": 1269
+          }
+        }
+      },
+      "hekat_sars2": {
+        "study": "ERP169152_HEKAT_SARS2",
+        "runs": 3,
+        "total_reads": 13225161,
+        "mapped_sense": 4346476,
+        "pos_targets_plus": 5,
+        "neg_targets_plus": 2,
+        "metrics": {
+          "all_a12": {
+            "AA": 347,
+            "AB": 13577,
+            "XX": 8045
+          },
+          "all_a14": {
+            "AA": 156,
+            "AB": 10821,
+            "XX": 7360
+          },
+          "all_a15": {
+            "AA": 97,
+            "AB": 1389,
+            "XX": 5719
+          },
+          "all_a16": {
+            "AA": 79,
+            "AB": 458,
+            "XX": 5282
+          },
+          "all_a20": {
+            "AA": 44,
+            "AB": 253,
+            "XX": 3918
+          },
+          "cds_clean_a12": {
+            "AA": 39,
+            "AB": 439,
+            "XX": 6538
+          },
+          "cds_clean_a14": {
+            "AA": 37,
+            "AB": 389,
+            "XX": 6082
+          },
+          "cds_clean_a15": {
+            "AA": 36,
+            "AB": 371,
+            "XX": 4595
+          },
+          "cds_clean_a16": {
+            "AA": 34,
+            "AB": 326,
+            "XX": 4278
+          },
+          "cds_clean_a20": {
+            "AA": 25,
+            "AB": 212,
+            "XX": 3112
+          }
+        }
+      },
+      "hekat_mock": {
+        "study": "ERP169152_HEKAT_SARS2",
+        "runs": 3,
+        "total_reads": 14032107,
+        "mapped_sense": 4892512,
+        "pos_targets_plus": 2,
+        "neg_targets_plus": 3,
+        "metrics": {
+          "all_a12": {
+            "AA": 429,
+            "AB": 25293,
+            "XX": 8043
+          },
+          "all_a14": {
+            "AA": 169,
+            "AB": 20389,
+            "XX": 7252
+          },
+          "all_a15": {
+            "AA": 97,
+            "AB": 2191,
+            "XX": 5351
+          },
+          "all_a16": {
+            "AA": 73,
+            "AB": 544,
+            "XX": 4930
+          },
+          "all_a20": {
+            "AA": 43,
+            "AB": 247,
+            "XX": 3619
+          },
+          "cds_clean_a12": {
+            "AA": 42,
+            "AB": 471,
+            "XX": 6585
+          },
+          "cds_clean_a14": {
+            "AA": 41,
+            "AB": 419,
+            "XX": 6071
+          },
+          "cds_clean_a15": {
+            "AA": 39,
+            "AB": 394,
+            "XX": 4361
+          },
+          "cds_clean_a16": {
+            "AA": 37,
+            "AB": 354,
+            "XX": 4026
+          },
+          "cds_clean_a20": {
+            "AA": 26,
+            "AB": 216,
+            "XX": 2927
+          }
+        }
+      }
+    },
+    "hekat_clean_reps1_3_cds": {
+      "sars2": {
+        "sense": 2941012,
+        "AA15": 4,
+        "AB15": 68,
+        "XX15": 266,
+        "AA20": 2,
+        "AB20": 17,
+        "XX20": 129,
+        "tgt": 2
+      },
+      "mock": {
+        "sense": 3568406,
+        "AA15": 1,
+        "AB15": 111,
+        "XX15": 379,
+        "AA20": 1,
+        "AB20": 28,
+        "XX20": 193,
+        "tgt": 0
+      }
+    }
+  },
+  "srp646980_4v4": {
+    "metrics": {
+      "RP+HK del AA / 100k (all)": {
+        "pic_counts": [
+          45,
+          36,
+          27,
+          33
+        ],
+        "ctrl_counts": [
+          0,
+          5,
+          2,
+          2
+        ],
+        "pic_sum": 141,
+        "ctrl_sum": 9,
+        "pic_mean_per100k": 3.2090268596308196,
+        "ctrl_mean_per100k": 0.14963423545982002,
+        "fold": 21.445806501230205,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK del AA / 100k (layout-dedup)": {
+        "pic_counts": [
+          41,
+          34,
+          24,
+          28
+        ],
+        "ctrl_counts": [
+          0,
+          5,
+          1,
+          2
+        ],
+        "pic_sum": 127,
+        "ctrl_sum": 8,
+        "pic_mean_per100k": 2.897957867024273,
+        "ctrl_mean_per100k": 0.1331738069882827,
+        "fold": 21.760719563113863,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK del AA / 100k (20-120nt)": {
+        "pic_counts": [
+          34,
+          29,
+          22,
+          25
+        ],
+        "ctrl_counts": [
+          0,
+          3,
+          2,
+          2
+        ],
+        "pic_sum": 110,
+        "ctrl_sum": 7,
+        "pic_mean_per100k": 2.501941817986258,
+        "ctrl_mean_per100k": 0.11601588575771221,
+        "fold": 21.565510633701646,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK del AA / 100k (121-300nt)": {
+        "pic_counts": [
+          8,
+          3,
+          1,
+          6
+        ],
+        "ctrl_counts": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pic_sum": 18,
+        "ctrl_sum": 1,
+        "pic_mean_per100k": 0.4131960360627139,
+        "ctrl_mean_per100k": 0.0168091748510539,
+        "fold": 24.581577604138452,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK del XX / 100k (ctrl)": {
+        "pic_counts": [
+          55,
+          54,
+          50,
+          57
+        ],
+        "ctrl_counts": [
+          33,
+          42,
+          68,
+          47
+        ],
+        "pic_sum": 216,
+        "ctrl_sum": 190,
+        "pic_mean_per100k": 4.848978307846699,
+        "ctrl_mean_per100k": 3.1328591904508785,
+        "fold": 1.5477804820039927,
+        "exact_perm_p_4v4": 0.05714285714285714
+      },
+      "RP+HK circ AA / 100k (all)": {
+        "pic_counts": [
+          20,
+          14,
+          18,
+          23
+        ],
+        "ctrl_counts": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "pic_sum": 75,
+        "ctrl_sum": 2,
+        "pic_mean_per100k": 1.672512888141801,
+        "ctrl_mean_per100k": 0.0336183497021078,
+        "fold": 49.749999716284044,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK circ AA / 100k (20-120nt)": {
+        "pic_counts": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "ctrl_counts": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pic_sum": 4,
+        "ctrl_sum": 1,
+        "pic_mean_per100k": 0.09495566554321376,
+        "ctrl_mean_per100k": 0.0168091748510539,
+        "fold": 5.649037884644304,
+        "exact_perm_p_4v4": 0.14285714285714285
+      },
+      "RP+HK circ AA / 100k (121-300nt)": {
+        "pic_counts": [
+          18,
+          13,
+          17,
+          23
+        ],
+        "ctrl_counts": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pic_sum": 71,
+        "ctrl_sum": 1,
+        "pic_mean_per100k": 1.5775572225985872,
+        "ctrl_mean_per100k": 0.0168091748510539,
+        "fold": 93.85096154792379,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "RP+HK circ XX / 100k (ctrl)": {
+        "pic_counts": [
+          98,
+          90,
+          90,
+          84
+        ],
+        "ctrl_counts": [
+          120,
+          98,
+          114,
+          120
+        ],
+        "pic_sum": 362,
+        "ctrl_sum": 452,
+        "pic_mean_per100k": 8.16152353029969,
+        "ctrl_mean_per100k": 7.447032275019433,
+        "fold": 1.095943085633853,
+        "exact_perm_p_4v4": 0.42857142857142855
+      },
+      "13-Islet del mh0 AA / 100k": {
+        "pic_counts": [
+          5,
+          5,
+          3,
+          5
+        ],
+        "ctrl_counts": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "pic_sum": 18,
+        "ctrl_sum": 1,
+        "pic_mean_per100k": 0.6270650428298089,
+        "ctrl_mean_per100k": 0.02557144508327597,
+        "fold": 24.522080812707642,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "13-Islet del mh0 AA+AB / 100k": {
+        "pic_counts": [
+          14,
+          16,
+          9,
+          10
+        ],
+        "ctrl_counts": [
+          0,
+          3,
+          1,
+          0
+        ],
+        "pic_sum": 49,
+        "ctrl_sum": 4,
+        "pic_mean_per100k": 1.7037927157087884,
+        "ctrl_mean_per100k": 0.10343042689541782,
+        "fold": 16.47283847558276,
+        "exact_perm_p_4v4": 0.02857142857142857
+      },
+      "13-Islet del mh0 XX / 100k (ctrl)": {
+        "pic_counts": [
+          37,
+          36,
+          21,
+          26
+        ],
+        "ctrl_counts": [
+          64,
+          24,
+          45,
+          38
+        ],
+        "pic_sum": 120,
+        "ctrl_sum": 171,
+        "pic_mean_per100k": 4.170157582081944,
+        "ctrl_mean_per100k": 4.612091505964705,
+        "fold": 0.9041792810677718,
+        "exact_perm_p_4v4": 0.7428571428571429
+      },
+      "13-Islet circ mh0 AA / 100k": {
+        "pic_counts": [
+          3,
+          0,
+          1,
+          3
+        ],
+        "ctrl_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pic_sum": 7,
+        "ctrl_sum": 0,
+        "pic_mean_per100k": 0.24092785229969366,
+        "ctrl_mean_per100k": 0.0,
+        "fold": null,
+        "exact_perm_p_4v4": 0.14285714285714285
+      }
+    },
+    "ins_events": [
+      [
+        "PIC1",
+        "PIC",
+        "DEL",
+        "133",
+        "346",
+        213,
+        1,
+        "AB",
+        "TT/TG",
+        "23",
+        "0",
+        "9",
+        "369"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "DEL",
+        "133",
+        "346",
+        213,
+        1,
+        "AB",
+        "TT/TG",
+        "23",
+        "0",
+        "9",
+        "369"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "DEL",
+        "298",
+        "374",
+        76,
+        1,
+        "AB",
+        "TT/TG",
+        "48",
+        "0",
+        "188",
+        "422"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "DEL",
+        "298",
+        "391",
+        93,
+        1,
+        "AA",
+        "TT/TA",
+        "43",
+        "1",
+        "240",
+        "454"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "DEL",
+        "117",
+        "133",
+        16,
+        0,
+        "AB",
+        "TG/TT",
+        "47",
+        "1",
+        "63",
+        "220"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "CIRC",
+        "205",
+        "391",
+        186,
+        0,
+        "AA",
+        "TT/TA",
+        "48",
+        "1",
+        "-",
+        "-"
+      ],
+      [
+        "PIC1",
+        "PIC",
+        "CIRC",
+        "133",
+        "365",
+        232,
+        1,
+        "AB",
+        "TT/TC",
+        "49",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "DEL",
+        "298",
+        "391",
+        93,
+        1,
+        "AA",
+        "TT/TA",
+        "27",
+        "0",
+        "271",
+        "465"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "DEL",
+        "299",
+        "348",
+        49,
+        0,
+        "AB",
+        "TG/TA",
+        "40",
+        "1",
+        "238",
+        "430"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "CIRC",
+        "135",
+        "391",
+        256,
+        0,
+        "AB",
+        "TG/TA",
+        "50",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "CIRC",
+        "164",
+        "391",
+        227,
+        1,
+        "AB",
+        "TG/TA",
+        "49",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "CIRC",
+        "164",
+        "391",
+        227,
+        1,
+        "AB",
+        "TG/TA",
+        "49",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "CIRC",
+        "135",
+        "391",
+        256,
+        0,
+        "AB",
+        "TG/TA",
+        "16",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC2",
+        "PIC",
+        "CIRC",
+        "133",
+        "346",
+        213,
+        1,
+        "AB",
+        "TT/TG",
+        "23",
+        "1",
+        "-",
+        "-"
+      ],
+      [
+        "PIC3",
+        "PIC",
+        "DEL",
+        "92",
+        "133",
+        41,
+        0,
+        "AB",
+        "TG/TT",
+        "30",
+        "0",
+        "62",
+        "236"
+      ],
+      [
+        "PIC4",
+        "PIC",
+        "DEL",
+        "299",
+        "391",
+        92,
+        1,
+        "AB",
+        "TG/TA",
+        "44",
+        "1",
+        "242",
+        "461"
+      ],
+      [
+        "PIC4",
+        "PIC",
+        "CIRC",
+        "133",
+        "367",
+        234,
+        0,
+        "AA",
+        "TT/TA",
+        "48",
+        "1",
+        "-",
+        "-"
+      ],
+      [
+        "PIC4",
+        "PIC",
+        "CIRC",
+        "185",
+        "382",
+        197,
+        0,
+        "AB",
+        "TG/TA",
+        "49",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "PIC4",
+        "PIC",
+        "CIRC",
+        "117",
+        "391",
+        274,
+        0,
+        "AB",
+        "TG/TA",
+        "23",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "Ctrl2",
+        "Ctrl",
+        "CIRC",
+        "133",
+        "346",
+        213,
+        1,
+        "AB",
+        "TT/TG",
+        "34",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "Ctrl3",
+        "Ctrl",
+        "CIRC",
+        "45",
+        "332",
+        287,
+        0,
+        "AB",
+        "TC/TT",
+        "26",
+        "0",
+        "-",
+        "-"
+      ],
+      [
+        "Ctrl4",
+        "Ctrl",
+        "DEL",
+        "279",
+        "382",
+        103,
+        1,
+        "AB",
+        "TG/TA",
+        "30",
+        "1",
+        "208",
+        "465"
+      ],
+      [
+        "Ctrl4",
+        "Ctrl",
+        "CIRC",
+        "133",
+        "365",
+        232,
+        1,
+        "AB",
+        "TT/TC",
+        "17",
+        "0",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  "srp646980_granule_delAA_by_gene": {
+    "CPE": {
+      "pic": 9,
+      "ctrl": 0
+    },
+    "PCSK1": {
+      "pic": 3,
+      "ctrl": 0
+    },
+    "PTPRN": {
+      "pic": 3,
+      "ctrl": 0
+    },
+    "SCG2": {
+      "pic": 2,
+      "ctrl": 1
+    },
+    "SLC30A8": {
+      "pic": 1,
+      "ctrl": 0
+    }
+  },
+  "gse278756_endoc_9of9": {
+    "n_cvb4": 6,
+    "n_ctrl": 3,
+    "rphk_circ_AAAB_cvb4": 18,
+    "rphk_circ_XX_cvb4": 15,
+    "rphk_circ_AAAB_ctrl": 2,
+    "rphk_circ_XX_ctrl": 19,
+    "rphk_circ_mean_rate_cvb4": 1.0267,
+    "rphk_circ_mean_rate_ctrl": 0.1622,
+    "rphk_circ_rank_perm_1sided": "1/84 (0.01190)",
+    "rphk_circ_rank_perm_2sided": "2/84 (0.02381)",
+    "rphk_circ_presence_exact_1sided": "1/12 (0.08333)",
+    "rphk_circ_event_fisher_p": 0.0011764751779803524,
+    "rphk_circ_event_or": 11.4,
+    "islet_del_AAAB_cvb4": 20,
+    "islet_del_XX_cvb4": 378,
+    "islet_del_AAAB_ctrl": 0,
+    "islet_del_XX_ctrl": 215,
+    "islet_del_event_fisher_p": 0.00018793911180819929,
+    "islet_no_ptprn_cvb4_AAAB_XX": [
+      16,
+      15
+    ],
+    "islet_no_ptprn_ctrl_AAAB_XX": [
+      0,
+      10
+    ]
+  },
+  "prjna703954_cytokine_riboseq_6lanes": {
+    "project": "PRJNA703954",
+    "scope": "6 of 24 sequencing lanes (1 lane per biological replicate: 3 IFN-gamma+IL-1beta 24h vs 3 untreated EndoC-betaH1)",
+    "total_reads": 94544517,
+    "cyto_intact_exact": 100501,
+    "ctrl_intact_exact": 98779,
+    "total_target_hits": 0,
+    "runs": [
+      {
+        "run": "SRR13762817",
+        "sample": "CYT1",
+        "arm": "cyto",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 14072000,
+        "valid_reads": 13877108,
+        "intact_exact": 11053,
+        "intact_1mm": 9385,
+        "cds_26_34_f0": 3012,
+        "cds_26_34_f1": 785,
+        "cds_26_34_f2": 753,
+        "cds_28_30_f0": 2578,
+        "cds_28_30_f1": 461,
+        "cds_28_30_f2": 548,
+        "target_hits": 0,
+        "denovo_hits": 12
+      },
+      {
+        "run": "SRR13762821",
+        "sample": "CYT2",
+        "arm": "cyto",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 13012779,
+        "valid_reads": 12844828,
+        "intact_exact": 13073,
+        "intact_1mm": 10853,
+        "cds_26_34_f0": 3148,
+        "cds_26_34_f1": 871,
+        "cds_26_34_f2": 746,
+        "cds_28_30_f0": 2676,
+        "cds_28_30_f1": 479,
+        "cds_28_30_f2": 564,
+        "target_hits": 0,
+        "denovo_hits": 12
+      },
+      {
+        "run": "SRR13762825",
+        "sample": "EndoCyto3",
+        "arm": "cyto",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 18470046,
+        "valid_reads": 18270649,
+        "intact_exact": 76375,
+        "intact_1mm": 39400,
+        "cds_26_34_f0": 16012,
+        "cds_26_34_f1": 4416,
+        "cds_26_34_f2": 4931,
+        "cds_28_30_f0": 13503,
+        "cds_28_30_f1": 3233,
+        "cds_28_30_f2": 3437,
+        "target_hits": 0,
+        "denovo_hits": 51
+      },
+      {
+        "run": "SRR13762829",
+        "sample": "EndoNT1",
+        "arm": "ctrl",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 16210774,
+        "valid_reads": 16019983,
+        "intact_exact": 65753,
+        "intact_1mm": 39146,
+        "cds_26_34_f0": 14551,
+        "cds_26_34_f1": 4064,
+        "cds_26_34_f2": 4208,
+        "cds_28_30_f0": 12485,
+        "cds_28_30_f1": 3038,
+        "cds_28_30_f2": 2953,
+        "target_hits": 0,
+        "denovo_hits": 39
+      },
+      {
+        "run": "SRR13762833",
+        "sample": "NT2",
+        "arm": "ctrl",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 16330533,
+        "valid_reads": 16110719,
+        "intact_exact": 18532,
+        "intact_1mm": 14133,
+        "cds_26_34_f0": 5088,
+        "cds_26_34_f1": 1233,
+        "cds_26_34_f2": 1091,
+        "cds_28_30_f0": 4309,
+        "cds_28_30_f1": 715,
+        "cds_28_30_f2": 764,
+        "target_hits": 0,
+        "denovo_hits": 13
+      },
+      {
+        "run": "SRR13762837",
+        "sample": "NT3",
+        "arm": "ctrl",
+        "project": "PRJNA703954",
+        "mode": "pretrimmed",
+        "total_reads": 16448385,
+        "valid_reads": 16225126,
+        "intact_exact": 14494,
+        "intact_1mm": 10299,
+        "cds_26_34_f0": 3628,
+        "cds_26_34_f1": 1002,
+        "cds_26_34_f2": 744,
+        "cds_28_30_f0": 2992,
+        "cds_28_30_f1": 513,
+        "cds_28_30_f2": 517,
+        "target_hits": 0,
+        "denovo_hits": 5
+      }
+    ]
+  },
+  "gse244125_full27": {
+    "n_completed": 27,
+    "n_wt_activated": 9,
+    "n_control_ko_bsa_rnasea": 18,
+    "wt_act_circAA_sum": 2269,
+    "ctl_circAA_sum": 9,
+    "wt_act_circAAAB_sum": 5547,
+    "ctl_circAAAB_sum": 84,
+    "wt_act_circXX_sum": 572,
+    "ctl_circXX_sum": 1468,
+    "wt_act_intact_sum": 24175897,
+    "ctl_intact_sum": 75036771,
+    "complete_separation_all": true,
+    "complete_separation_within_platform": true,
+    "unrestricted_1sided_p": "1/4686825 (2.134e-07)",
+    "within_platform_blocked_1sided_p": "1/542640 (1.843e-06)",
+    "novaseq50_only": {
+      "n_wt_act": 5,
+      "n_ctl": 15,
+      "wt_act_circAA": 1490,
+      "ctl_circAA": 5,
+      "wt_act_circXX": 382,
+      "ctl_circXX": 1215,
+      "wt_act_intact": 20636478,
+      "ctl_intact": 67898817,
+      "ns50_1sided_p": "1/15504 (6.450e-05)"
+    },
+    "reciprocal_del_circ_nulls": {
+      "SRR26186551": {
+        "label": "WT_PIC_1_HS75",
+        "seed": 42,
+        "n_perm": 2000,
+        "obs_exact_AAAB": 12,
+        "nullA_mean": 4.058,
+        "nullA_p": 0.0005,
+        "nullB_mean": 0.269,
+        "nullB_p": 0.0005,
+        "exact_matches": [
+          "EEF1A1:750-889",
+          "EEF1A1:889-1068",
+          "EEF1A1:889-1098",
+          "FTL:285-534",
+          "FTL:534-693",
+          "FTL:534-726",
+          "RPL23:194-407",
+          "RPL37A:118-243",
+          "RPS17:227-411",
+          "RPS2:404-561",
+          "RPS6:244-486",
+          "RPS9:239-459"
+        ]
+      },
+      "SRR26186555": {
+        "label": "WT_25A_2_HS75",
+        "seed": 42,
+        "n_perm": 2000,
+        "obs_exact_AAAB": 6,
+        "nullA_mean": 1.94,
+        "nullA_p": 0.005997,
+        "nullB_mean": 0.1695,
+        "nullB_p": 0.0005,
+        "exact_matches": [
+          "ACTB:490-720",
+          "EEF1A1:750-889",
+          "FTL:589-693",
+          "GAPDH:353-580",
+          "GAPDH:579-823",
+          "RPS19:196-371"
+        ]
+      },
+      "SRR28561880": {
+        "label": "WT_PIC_3_NS50",
+        "seed": 42,
+        "n_perm": 2000,
+        "obs_exact_AAAB": 2,
+        "nullA_mean": 1.2495,
+        "nullA_p": 0.24038,
+        "nullB_mean": 0.0555,
+        "nullB_p": 0.001499,
+        "exact_matches": [
+          "RPS14:122-241",
+          "RPSA:494-596"
+        ]
+      },
+      "SRR28561882": {
+        "label": "WT_25A_4_NS50",
+        "seed": 42,
+        "n_perm": 2000,
+        "obs_exact_AAAB": 1,
+        "nullA_mean": 1.0425,
+        "nullA_p": 0.667166,
+        "nullB_mean": 0.1505,
+        "nullB_p": 0.138931,
+        "exact_matches": [
+          "RPL13A:43-161"
+        ]
+      }
+    }
+  },
+  "gse122967_hela_full20": {
+    "n_completed": 20,
+    "polyAminus_wt_act_circAA": 411,
+    "polyAminus_wt_act_circXX": 40,
+    "polyAminus_ctl_ko_circAA": 9,
+    "polyAminus_ctl_ko_circXX": 154,
+    "polyAplus_all_circAA": 1,
+    "polyAplus_wt_act_delAA": 778,
+    "polyAplus_ctl_ko_delAA": 2,
+    "polyAminus_perm_1sided": "1/495 (0.00202)"
+  },
+  "gse283221_rnaser_pcrfree": {
+    "runs": [
+      {
+        "acc": "SRR31559204",
+        "sample": "A549_H1N1_12h_RNaseR_PCRfree",
+        "condition": "H1N1_12h",
+        "total_pairs": 21831151,
+        "rphk_intact": 40233,
+        "del_AA": 10,
+        "del_AB": 20,
+        "del_XX": 4,
+        "circ_AA_rows": 21,
+        "circ_AA_uniq_intervals": 16,
+        "circ_AB": 14,
+        "circ_XX": 8,
+        "min_len": 145,
+        "max_len": 289,
+        "arm_ge25": 19,
+        "mm0": 17,
+        "arm_ge25_and_mm0": 15,
+        "exact_ov_GSE244125_allWT_rows": 8,
+        "exact_ov_GSE244125_allWT_intervals": 5
+      },
+      {
+        "acc": "SRR31559203",
+        "sample": "A549_H1N1_24h_RNaseR_PCRfree",
+        "condition": "H1N1_24h",
+        "total_pairs": 27249523,
+        "rphk_intact": 23265,
+        "del_AA": 12,
+        "del_AB": 24,
+        "del_XX": 10,
+        "circ_AA_rows": 31,
+        "circ_AA_uniq_intervals": 25,
+        "circ_AB": 51,
+        "circ_XX": 17,
+        "min_len": 126,
+        "max_len": 298,
+        "arm_ge25": 26,
+        "mm0": 24,
+        "arm_ge25_and_mm0": 20,
+        "exact_ov_GSE244125_allWT_rows": 11,
+        "exact_ov_GSE244125_allWT_intervals": 10
+      }
+    ]
+  },
+  "prjna1199468_kshv_ligase_kd": [
+    {
+      "acc": "SRR31749941",
+      "sample": "KSHV_siNTC",
+      "total_pairs": 47962479,
+      "rphk_intact": 386862,
+      "del_AA": 31,
+      "del_AB": 57,
+      "del_XX": 58,
+      "circ_AA": 7,
+      "circ_AB": 8,
+      "circ_XX": 31,
+      "circ_AA_per_100k": 1.8094,
+      "RTCB": 304,
+      "RLIG1": 101,
+      "OAS1": 109,
+      "ISG15": 1208,
+      "RNASEL": 11,
+      "KSHV_PAN": 118487
+    },
+    {
+      "acc": "SRR31749940",
+      "sample": "KSHV_siRTCB",
+      "total_pairs": 59951382,
+      "rphk_intact": 556792,
+      "del_AA": 28,
+      "del_AB": 43,
+      "del_XX": 54,
+      "circ_AA": 3,
+      "circ_AB": 12,
+      "circ_XX": 31,
+      "circ_AA_per_100k": 0.5388,
+      "RTCB": 78,
+      "RLIG1": 212,
+      "OAS1": 248,
+      "ISG15": 1905,
+      "RNASEL": 15,
+      "KSHV_PAN": 155864
+    },
+    {
+      "acc": "SRR31749939",
+      "sample": "KSHV_siRLIG1",
+      "total_pairs": 55255948,
+      "rphk_intact": 374030,
+      "del_AA": 17,
+      "del_AB": 17,
+      "del_XX": 169,
+      "circ_AA": 0,
+      "circ_AB": 2,
+      "circ_XX": 36,
+      "circ_AA_per_100k": 0.0,
+      "RTCB": 274,
+      "RLIG1": 27,
+      "OAS1": 16,
+      "ISG15": 452,
+      "RNASEL": 14,
+      "KSHV_PAN": 164521
+    }
+  ],
+  "modal_engine9_and_9b_hla": {
+    "n_files": 61,
+    "total_est_usd": 2.7453,
+    "total_1pct_target_psms": 177795,
+    "true_junction_1pct_global_candidates": 1,
+    "true_junction_1pct_subgroup_fdr_confirmed": 0,
+    "true_junction_5pct_global_candidates": 13,
+    "intact_3frame_altorf_posctrl_1pct_hits": 14,
+    "intact_3frame_altorf_unique_peps": [
+      "GTIRPLGRK"
+    ],
+    "circ_decoys_1pct_5pct": [
+      2,
+      18
+    ],
+    "gran_decoys_1pct_5pct": [
+      0,
+      0
+    ],
+    "subgroup_fdr_verdict": "ZERO confirmed junction-spanning peptides across 61 mixed-species Engine 9/9b files (55 human + 6 separate mouse NIT-1 PXD041227 files; 84 total human searches across 63 distinct human files combining prior 29-file linear wave with 21 repeated files [10 MSV000087225, 6 PXD025499, 5 PXD042711], 250,886 summed 1%-spectrum-q human target matches via Sage 0.14.7 with generated reverse decoys; 0:0 granule/INS targets vs decoys at 1%; 1 unverified 5-peak singleton RNL_CIRC candidate GVFLFISVK vs 2 decoys at 1% global spectrum q [subgroup FDR unestimated]; 14/16 positive runs across 8 odd/even sample groups of intact +1-CHGA altORF GTIRPLGRK in PXD045265 as a noncanonical beta-cell reference peptide, without claiming global sensitivity to rare junctions).",
+    "true_junction_1pct_details": [
+      {
+        "cohort": "PXD056070_BetaCell_nuORF_B",
+        "sample_id": "PXD056070_20220502_HLA9-11_DDA_iRT",
+        "condition": "beta_hla",
+        "kind": "RNL_CIRC",
+        "peptide": "GVFLFISVK",
+        "naked": "GVFLFISVK",
+        "il_norm": "GVFLFLSVK",
+        "strictly_novel_286k_il": true,
+        "proteins": "RNL_CIRC|RPL23|126_300|f2|AA",
+        "novel_manifest_entries": "RNL_CIRC|RPL23|126_300|f2|AA",
+        "scannr": "controllerType=0 controllerNumber=1 scan=48418",
+        "charge": 2,
+        "precursor_ppm": 2.97,
+        "fragment_ppm": 5.07,
+        "hyperscore": 22.75,
+        "delta_next": 22.75,
+        "matched_peaks": 5,
+        "longest_b": 1,
+        "longest_y": 2,
+        "matched_intensity_pct": 18.02,
+        "rt": 118.14,
+        "predicted_rt": 0.9,
+        "spectrum_q": 0.002652,
+        "peptide_q": 0.005563,
+        "pass_1pct": true
+      }
+    ],
+    "n_files_mixed_species_note": "61 mixed-species files = 55 human (21 Engine 9 + 34 Engine 9b) + 6 mouse NIT-1 (PXD041227, tallied separately)",
+    "verdict": "ZERO confirmed junction-spanning peptides across 61 mixed-species Engine 9/9b files (55 human + 6 separate mouse NIT-1 PXD041227 files; 84 total human searches across 63 distinct human files combining prior 29-file linear wave with 21 repeated files [10 MSV000087225, 6 PXD025499, 5 PXD042711], 250,886 summed 1%-spectrum-q human target matches via Sage 0.14.7 with generated reverse decoys; 0:0 granule/INS targets vs decoys at 1%; 1 unverified 5-peak singleton RNL_CIRC candidate GVFLFISVK vs 2 decoys at 1% global spectrum q [subgroup FDR unestimated]; 14/16 positive runs across 8 odd/even sample groups of intact +1-CHGA altORF GTIRPLGRK in PXD045265 as a noncanonical beta-cell reference peptide, without claiming global sensitivity to rare junctions)."
+  },
+  "primary_islet_er_stress_and_cytokine_control": {
+    "n_completed": 24,
+    "n_expected": 24,
+    "by_arm": {
+      "GSE152615_HumanIslet_BFA__BFA": {
+        "n": 4,
+        "pairs": 169674993,
+        "ins_cov298": 273426,
+        "six_ins": 1,
+        "isl_int": 1058469,
+        "isl_dAA": 0,
+        "isl_dAB": 0,
+        "isl_dXX": 1397,
+        "rphk_int": 6531884,
+        "rphk_dAA": 15,
+        "rphk_cAA": 0,
+        "rphk_cXX": 82,
+        "xbp1s": 1707,
+        "xbp1u": 1909,
+        "oas1": 39,
+        "isg15": 1294
+      },
+      "GSE152615_HumanIslet_BFA__DMSO": {
+        "n": 4,
+        "pairs": 173995408,
+        "ins_cov298": 883743,
+        "six_ins": 4,
+        "isl_int": 2939584,
+        "isl_dAA": 6,
+        "isl_dAB": 3,
+        "isl_dXX": 1157,
+        "rphk_int": 6489656,
+        "rphk_dAA": 17,
+        "rphk_cAA": 0,
+        "rphk_cXX": 95,
+        "xbp1s": 304,
+        "xbp1u": 2657,
+        "oas1": 399,
+        "isg15": 1061
+      },
+      "GSE251911_HumanIslet_TG_Cyto__Cytokines": {
+        "n": 4,
+        "pairs": 268863342,
+        "ins_cov298": 980565,
+        "six_ins": 0,
+        "isl_int": 4560868,
+        "isl_dAA": 0,
+        "isl_dAB": 5,
+        "isl_dXX": 1567,
+        "rphk_int": 9083546,
+        "rphk_dAA": 36,
+        "rphk_cAA": 0,
+        "rphk_cXX": 277,
+        "xbp1s": 821,
+        "xbp1u": 12027,
+        "oas1": 27112,
+        "isg15": 59846
+      },
+      "GSE251911_HumanIslet_TG_Cyto__DMSO": {
+        "n": 4,
+        "pairs": 323554928,
+        "ins_cov298": 1377698,
+        "six_ins": 1,
+        "isl_int": 6387864,
+        "isl_dAA": 3,
+        "isl_dAB": 10,
+        "isl_dXX": 1891,
+        "rphk_int": 12959623,
+        "rphk_dAA": 33,
+        "rphk_cAA": 0,
+        "rphk_cXX": 411,
+        "xbp1s": 823,
+        "xbp1u": 13408,
+        "oas1": 2820,
+        "isg15": 2114
+      },
+      "GSE251911_HumanIslet_TG_Cyto__Thapsigargin": {
+        "n": 4,
+        "pairs": 313615571,
+        "ins_cov298": 987512,
+        "six_ins": 0,
+        "isl_int": 4924216,
+        "isl_dAA": 7,
+        "isl_dAB": 2,
+        "isl_dXX": 1664,
+        "rphk_int": 13704833,
+        "rphk_dAA": 58,
+        "rphk_cAA": 4,
+        "rphk_cXX": 472,
+        "xbp1s": 3504,
+        "xbp1u": 10789,
+        "oas1": 4090,
+        "isg15": 4448
+      },
+      "GSE251911_HumanIslet_TG_Cyto__Untreated": {
+        "n": 4,
+        "pairs": 309557620,
+        "ins_cov298": 1157643,
+        "six_ins": 1,
+        "isl_int": 5851525,
+        "isl_dAA": 3,
+        "isl_dAB": 7,
+        "isl_dXX": 1802,
+        "rphk_int": 13108179,
+        "rphk_dAA": 52,
+        "rphk_cAA": 1,
+        "rphk_cXX": 389,
+        "xbp1s": 849,
+        "xbp1u": 13585,
+        "oas1": 2206,
+        "isg15": 1268
+      }
+    }
+  },
+  "revision": "2.6",
+  "primary_islet_14donor_nonviral_specificity": {
+    "n_donors": 14,
+    "n_libraries": 36,
+    "total_pairs": 3031783372,
+    "stressed_18libs": {
+      "n_libs": 18,
+      "total_pairs": 1474445433,
+      "ins_cov298": 5517278,
+      "six_ins": 2,
+      "six_ins_per_100k": 0.0362,
+      "rphk_circAA": 5
+    },
+    "control_18libs": {
+      "n_libs": 18,
+      "total_pairs": 1557337939,
+      "ins_cov298": 7390245,
+      "six_ins": 8,
+      "six_ins_per_100k": 0.1083,
+      "rphk_circAA": 2
+    },
+    "six_ins_rate_ratio_stressed_vs_ctrl": 0.335,
+    "six_ins_zero_mismatch_reads_across_all_36_libs": 0,
+    "ins_3utr_snp_note": "All 10 baseline 6INS calls across the 36 libraries carry mm=1 specifically at common human INS 3'-UTR variants at 0-based offsets 400 and 413 (9 CC, 1 TA vs CA reference). Under mm<=1, CA and CC alleles are detected while TA alleles on [*,391) joins are excluded; thus 2 vs 8 remains a descriptive comparison of retained reads without assuming allele exclusion cancels across TA/TA donors.",
+    "n_sample_sets_note": "4 + 4 + 6 = 14 sample sets/preparations across three studies (cross-study donor identity not asserted)"
+  },
+  "gse148058_6donor_18h_ifna": {
+    "ctrl_18h": {
+      "n_runs": 6,
+      "total_pairs": 750229983,
+      "ins_cov298": 3971161,
+      "six_ins": 2,
+      "six_ins_mm0": 0,
+      "isl_intact": 27282174,
+      "isl_delAA": 7,
+      "isl_delAB": 13,
+      "rphk_intact": 46667484,
+      "rphk_delAA": 77,
+      "rphk_circAA": 1,
+      "OAS1": 6478,
+      "ISG15": 9940
+    },
+    "ifna_18h": {
+      "n_runs": 6,
+      "total_pairs": 722291527,
+      "ins_cov298": 3275775,
+      "six_ins": 1,
+      "six_ins_mm0": 0,
+      "isl_intact": 22148055,
+      "isl_delAA": 13,
+      "isl_delAB": 9,
+      "rphk_intact": 28942676,
+      "rphk_delAA": 96,
+      "rphk_circAA": 1,
+      "OAS1": 316784,
+      "ISG15": 1301369
+    },
+    "OAS1_fold": 48.9,
+    "ISG15_fold": 130.92,
+    "six_ins_rr": 0.606
+  },
+  "gse318038_ifih1_isogenic_scislets": {
+    "pmid": "42787837",
+    "doi": "10.1016/j.isci.2026.117560",
+    "n_matrices": 32,
+    "n_cells_umi500": 123050,
+    "n_beta_strict": 27999,
+    "n_beta_broad": 37040,
+    "paired_16contrasts_946T_vs_627X_beta_strict": {
+      "IFIH1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 3.33,
+        "median_ratio": 5.68,
+        "max_ratio": 10.57
+      },
+      "OAS1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.09,
+        "median_ratio": 2.13,
+        "max_ratio": 6.66
+      },
+      "OAS2": {
+        "n_946T_gt_627X": 15,
+        "n_pairs": 16,
+        "min_ratio": 1.24,
+        "median_ratio": 3.46,
+        "max_ratio": 8.0,
+        "median_ratio_note": "3.46 from full-precision CPM (3.47 from rounded CPM; 3.45 raw counts with 14 higher)"
+      },
+      "OAS3": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 2.83,
+        "median_ratio": 8.25,
+        "max_ratio": 17.99
+      },
+      "OASL": {
+        "n_946T_gt_627X": 14,
+        "n_pairs": 16,
+        "min_ratio": 0.62,
+        "median_ratio": 9.55,
+        "max_ratio": 36.62
+      },
+      "RNASEL": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.16,
+        "median_ratio": 1.77,
+        "max_ratio": 2.55
+      },
+      "ISG15": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 3.39,
+        "median_ratio": 5.95,
+        "max_ratio": 30.75
+      },
+      "STAT1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.17,
+        "median_ratio": 1.49,
+        "max_ratio": 3.26
+      },
+      "PSMB8": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.09,
+        "median_ratio": 1.41,
+        "max_ratio": 2.17
+      },
+      "PSMB9": {
+        "n_946T_gt_627X": 15,
+        "n_pairs": 16,
+        "min_ratio": 0.82,
+        "median_ratio": 2.04,
+        "max_ratio": 13.45
+      },
+      "TAP1": {
+        "n_946T_gt_627X": 13,
+        "n_pairs": 16,
+        "min_ratio": 0.86,
+        "median_ratio": 1.53,
+        "max_ratio": 4.22
+      },
+      "INS": {
+        "n_946T_gt_627X": 0,
+        "n_pairs": 16,
+        "min_ratio": 0.21,
+        "median_ratio": 0.39,
+        "max_ratio": 0.5
+      },
+      "RTCB": {
+        "n_946T_gt_627X": 13,
+        "n_pairs": 16,
+        "min_ratio": 0.9,
+        "median_ratio": 1.02,
+        "max_ratio": 1.3
+      }
+    },
+    "polyIC_48h_OAS3_B1_B2": {
+      "B1": [
+        67.4,
+        4.4,
+        15.29
+      ],
+      "B2": [
+        38.8,
+        2.2,
+        17.99
+      ]
+    },
+    "scope_note": "10x Chromium Fixed RNA Profiling (50-bp probe hybridization); cannot directly detect novel internal INS deletions or rnl-circRNAs. Connects T1D causal genetics to upstream OAS1/2/3-RNASEL priming and identifies CH1-064 IFIH1 A946T vs E627* SC-islets as a turnkey Gate 1A native ONT DRS pair.",
+    "proxy_label_note": "27,999 insulin-enriched SC-beta profiles (INS>=50, INS>GCG, INS>SST; published Data S3 calls 16,466 beta profiles). Excluding INS from depth normalization preserves 16/16 higher OAS3 (median 7.95x, range 2.70-17.19x), OAS1 (2.04x), and RNASEL (1.70x). RTCB spans 77.45-116.30 CPM; OAS2 is 15 higher + 1 0/0 tie; single donor genetic background CH1-064."
+  },
+  "modal_compute_usd_all_5_engines": 4.3147,
+  "hla_species_split_r23": {
+    "search_engine": "Sage (built-in linear discriminant q-value; no Percolator/MSFragger)",
+    "total_mixed_species_searches": 90,
+    "total_mixed_species_unique_files": 69,
+    "total_mixed_species_1pct_psms": 251696,
+    "human_only_searches": 84,
+    "human_only_distinct_files": 63,
+    "human_only_files_with_ge1_psm": 58,
+    "human_only_1pct_psms": 250886,
+    "human_prior_29f_psms": 73901,
+    "human_engine9_21f_psms": 47918,
+    "human_engine9b_34f_psms": 129067,
+    "human_new_wave_55f_psms": 176985,
+    "mouse_pxd041227_nit1_h2kd_files": 6,
+    "mouse_pxd041227_1pct_psms": 810,
+    "mouse_pxd041227_candidate_hits": 0,
+    "pxd042711_shared_between_waves_files": 5,
+    "gtirplgrk_posctrl_note": "14/16 positive LC-MS/MS runs (8/8 IFN-alpha, 6/8 basal) covering all 8 odd/even sample groups in PXD045265; intact WT CHGA +1 altORF positive reference peptide",
+    "looser_5pct_q_split": {
+      "rnl_circ_target_vs_decoy": "12:18",
+      "granule_target_vs_decoy": "1:0"
+    },
+    "repeated_files_across_waves": "21 (10 + 6 + 5)"
+  },
+  "title": "Antiviral RNase L Drives Linear and Reverse-Order Excised RNA Rewriting in Human Cells: A Candidate Mechanism Linking Enteroviruses and Genetics in Type 1 Diabetes",
+  "hla_proteomics_verdict": "0 confirmed junction-spanning peptides across 84 human DDA searches (63 distinct human files, 21 repeated across waves [10+6+5], 250,886 summed 1%-FDR human PSMs) plus 6 separate mouse NIT-1 H-2Kd files (PXD041227, 810 PSMs, 0 hits) and a separate 6-file 10 h CVB3 CaCo-2 competitive screen (PXD070471, 1,033,956 usable spectra counted once, 0 targets at 1% q). Intact +1-CHGA altORF GTIRPLGRK detected in 14/16 ECN90 runs (8 odd/even sample groups) as a positive noncanonical reference peptide.",
+  "srp646980_astra_r24_opportunity_sensitivity": {
+    "source": "17_srp646980_sensitivity.tsv",
+    "coding_layouts_pooled_AA": {
+      "pic": 14,
+      "ctrl": 1,
+      "ratio": 18.9216,
+      "weighting": "equal_library_weighting (ratio of equal-weight library means; pooled ratio 17.87)"
+    },
+    "coding_layouts_fixed_weights_AA": {
+      "pic": 14,
+      "ctrl": 1,
+      "ratio": 14.9222
+    },
+    "coding_layouts_fixed_weights_XX": {
+      "pic": 111,
+      "ctrl": 140,
+      "ratio": 1.0328
+    },
+    "coding_records_pooled_XX": {
+      "pic": 119,
+      "ctrl": 167,
+      "ratio": 0.9177
+    },
+    "coding_plus_extra_INS_records_XX": {
+      "pic": 120,
+      "ctrl": 171,
+      "ratio": 0.9042
+    },
+    "omit_CPE_layouts_AA": {
+      "pic": 6,
+      "ctrl": 1,
+      "ratio": 5.76
+    },
+    "broader_AA_plus_AB_layouts": {
+      "pic": 43,
+      "ctrl": 3,
+      "ratio": 19.62,
+      "omit_CPE_pic": 23,
+      "omit_CPE_ctrl": 2,
+      "omit_CPE_ratio": 14.1
+    }
+  },
+  "gate_1a_power_exact_conditional_alpha005": {
+    "rates_assumed": {
+      "cvb3_24h": "409/131487748",
+      "water_48h": "104/140247577"
+    },
+    "power_by_intact_INS_reads_per_arm": {
+      "1M": 0.11,
+      "2M": 0.37,
+      "3M": 0.58,
+      "5M": 0.84,
+      "10M": 0.99
+    }
+  },
+  "prjna1424588_comparator_correction_r26": {
+    "runs": [
+      "SRR37257150",
+      "SRR37257151",
+      "SRR37257152"
+    ],
+    "biosamples": [
+      "SAMN55390449",
+      "SAMN55390448",
+      "SAMN55390447"
+    ],
+    "label": "External normoxic IFN-gamma-stimulated A549 comparator (not unstimulated mock)"
+  },
+  "e09_pxd070471_verified_final": {
+    "source_file": "18_pxd070471_final.json",
+    "source_sha256": "bbbb53f8ebd11bd79b71e24ea7be568521c5eb0d349ce46a7692f5877f98633f",
+    "publication_pmid": "42319920",
+    "publication_doi": "10.1126/sciadv.aef5067",
+    "cell_model": "CaCo-2 human intestinal enterocytes, 10 h CVB3 (6 raw files)",
+    "usable_spectra_counted_once": 1033956,
+    "primary_host_search": {
+      "pairs": 1591510,
+      "eligible": 257924,
+      "vetoed": 250990,
+      "resolved_spectra": 6889,
+      "targets": 2953,
+      "decoys": 2960,
+      "min_target_q": 0.3333333333333333,
+      "targets_at_q01": 0
+    },
+    "exploratory_insulin_search": {
+      "pairs": 1455,
+      "eligible": 2335,
+      "vetoed": 2330,
+      "resolved_spectra": 5,
+      "targets": 0,
+      "decoys": 5,
+      "targets_at_q01": 0
+    },
+    "controls_six_gene_observations": [
+      161,
+      190
+    ],
+    "verdict": "0 targets at 1% q in both searches; different cell type (enterocyte, not beta-cell); beta-cell display remains open (Test 4)."
+  },
+  "e10_gse237448_nuclear_verified_final": {
+    "source_file": "19_gse237448_nuclear_final.json",
+    "source_sha256": "39e20d3e10b2e7dba18348e361f4843d31ef703719316c65c9bbee9e1e5fa0b8",
+    "publication_pmid": "38956087",
+    "design": "Matched 10x single-nucleus human islet DMSO (SRR25288244, 55/55 segs, 545,746,439 spots) vs BFA (SRR25288246, 65/65 segs, 641,422,881 spots), single preparation",
+    "xbp1s_left_fraction": {
+      "dmso": 0.43769,
+      "bfa": 0.60401
+    },
+    "index_six_site_spots": {
+      "dmso": [
+        39,
+        86822238,
+        0.449194
+      ],
+      "bfa": [
+        68,
+        94585778,
+        0.718924
+      ],
+      "descriptive_ratio": 1.6005
+    },
+    "index_two_391_shared_spots": {
+      "dmso": 18,
+      "bfa": 50,
+      "298_391_only": [
+        9,
+        39
+      ]
+    },
+    "index_four_unambiguous_spots": {
+      "dmso": [
+        21,
+        86822238,
+        0.241874
+      ],
+      "bfa": [
+        18,
+        94585778,
+        0.190303
+      ],
+      "descriptive_ratio": 0.7868,
+      "q20_dmso_bfa": [
+        19,
+        9
+      ]
+    },
+    "verdict": "The two shared-boundary end-391 sites accounted for the net increase (18 to 50; [298,391) alone 9 to 39). The four unambiguous sites fell in aggregate (21 to 18; 0.79x; Q20 19 to 9), although three rose individually (0->2, 18->6, 2->4, 1->6). Kept separate from bulk GSE152615 BFA (0.81x); bars universal exclusivity claims across assays.",
+    "individual_four_unambiguous_dmso_to_bfa": {
+      "298_348": [
+        0,
+        2
+      ],
+      "298_382": [
+        18,
+        6
+      ],
+      "332_348": [
+        2,
+        4
+      ],
+      "332_382": [
+        1,
+        6
+      ]
+    }
+  },
+  "astra_r5h_film_locked": {
+    "filename": "Islet-GAZE-003.mp4",
+    "duration_sec": 1023.5,
+    "chapters": 20,
+    "cues": 337,
+    "mp4_sha256": "6d213290e1d88b956c350fd4c5517dfb295f4bbf8414ad5baa15cbb3a3486f7a"
+  }
+}

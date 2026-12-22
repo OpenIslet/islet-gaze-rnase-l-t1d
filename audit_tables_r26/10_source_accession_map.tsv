@@ -1,0 +1,29 @@
+table_group	accession	description	citation	primary_owner
+Table_01_Native_DRS	PRJNA1269731	A549 WT & XRN1-KO +/- 2-5A native ONT DRS & 16-run/14-run Ribo-seq (P16/P14) + polysomes	PMID:41748288	E09/Astra
+Table_01_Native_DRS	ERP125915	A549-hACE2 SARS-CoV-2 & MRC-5 HCoV-OC43 (NS2+) native ONT DRS	PMID:34168039	Neon
+Table_01_Native_DRS	ERP138297	CaCo-2 SARS-CoV-2 High vs Low viral load native ONT DRS (BioSample-deduped)	PMID:38028201	Neon
+Table_01_Native_DRS	GSE308596	A549 H1N1 9 hpi vs 3 hpi (NS1+) SQK-RNA004 native ONT DRS	PMID:41066792	Neon
+Table_01_Native_DRS	SRR37257150;SRR37257151;SRR37257152	A549 normoxic IFN-gamma-stimulated comparator native ONT DRS (n=3; SAMN55390449/48/47)	SRA:PRJNA1424588;SRR37257150-52	Neon
+Table_01_Native_DRS	ERP169152	HEK-AT SARS-CoV-2 8 hpi vs Mock native ONT DRS (3 vs 3)	ENA:PRJEB85775;ERP169152	Neon
+Table_01_Native_DRS	SRP573807	HEK293 WT / ADAR1-OE / ADAR1-KO uninfected native ONT DRS	SRA:PRJNA1243074;SRP573807	Neon
+Table_02_RiboSeq	GSE158044;GSE244176	A549 Ribo-seq (P37 incl. nested P9 & P28) under RNase L activation	PMID:33556964;PMID:38823018	E08/E09
+Table_02_RiboSeq	PRJNA1269731	A549 Ribo-seq 16-run (P16) & deduplicated 7/7-pair (P14) + 2+2 polysomes	PMID:41748288	E09/Astra
+Table_03_Excised_Circ	GSE244125 (PRJNA1021271)	A549 WT vs RNASEL-KO (polyIC, 2-5A, None, RNase A, BSA) — full 27/27 census	PMID:38823018	Neon
+Table_03_Excised_Circ	GSE122967 (PRJNA507020)	HeLa WT vs RNASEL-KO (polyIC, live EMCV, ctrl) poly(A)-/Ribo- vs poly(A)+ — full 20/20 census	PMID:31031002	Neon
+Table_03_Excised_Circ	GSE283221 (PRJNA1192533)	A549 live PR8/H1N1 (12 h, 24 h) RNase R-digested + TruSeq PCR-Free — 2/2	GEO:GSE283221	Neon
+Table_03_Excised_Circ	PRJNA1199468	KSHV lytic reactivation siNTC / siRTCB / siRLIG1 RNA ligase depletion — 3/3 pilot	PMID:40033018	Neon
+Table_04_BetaCell_Islet	GSE274264	Primary human islets + CVB3 (24 h, 48 h, 48 h water) 10x 3' scRNA-seq	PMID:40892543	E08/E09
+Table_04_BetaCell_Islet	GSE247806	Primary human islets + CVB4 (24 h, 48 h, mock) 10x 3' scRNA-seq	PMID:39232561	E08/E09
+Table_04_BetaCell_Islet	GSE335464	Human pancreatic islets single-cell multi-omics (T1D GWAS & cytokine/viral stress)	PMID:40737125	E08/E09
+Table_04_BetaCell_Islet	SRP646980 (PRJNA1366636)	EndoC-betaH1 + poly(I:C) vs Control AHARIBO active-ribosome RNA-seq (4 paired replicates)	PMID:43164974	Neon/E08
+Table_04_BetaCell_Islet	GSE278756 (PRJNA1168578)	EndoC-betaH1 live CVB4-E2 / CVB4-JVB vs Control bulk RNA-seq — full 9/9 EndoC	PMID:39697323	Neon
+Table_04_BetaCell_Islet	GSE318038 (PRJNA1416366)	Isogenic CH1-064 T1D SC-islets IFIH1 A946T vs E627* (32 10x Flex matrices; expression priming only)	PMID:42787837	Neon
+Table_05_Specificity_HLA	PRJNA703954	EndoC-betaH1 IFN-gamma + IL-1beta (24 h) vs Control Ribo-seq (6 of 24 lanes, 3v3)	PMID:34554924;GEO:GSE167223	Neon
+Table_05_Specificity_HLA	GSE152615 (PRJNA639829)	Primary human islets Brefeldin A ER/Golgi stress vs DMSO — full 8/8 (4 paired donors)	PMID:32820009	Neon
+Table_05_Specificity_HLA	GSE251911 (PRJNA1055917)	Primary human islets 24 h Thapsigargin/DMSO & IL-1beta+IFN-gamma/Untreated — 4x4 paired donors (16 runs)	PMID:39383866	Neon
+Table_05_Specificity_HLA	GSE148058 (PRJNA622979)	Primary human islets 18 h Type I IFN-alpha vs Control — 12/12 (6 paired donors)	PMID:32444635	Neon
+Table_05_Specificity_HLA	MSV000087225;PXD025499;PXD036559;PXD042711	Prior 29-file human viral & beta-cell HLA-I linear-stitch sweep (Sage)	PMID:34171305;PMID:34166618;PMID:40413207;PMID:38446892	Neon
+Table_05_Specificity_HLA	PXD045265;PXD055862;PXD056070;MSV000087225;PXD025499;PXD042711	Engine 9b 34 new human beta-cell HLA-I files + Engine 9 21 repeated human files (10 MSV000087225, 6 PXD025499, 5 PXD042711) = 55 human rnl-circRNA + granule searches (Sage 0.14.7)	PMID:39824805;PMID:40896833;PMID:34171305;PMID:34166618;PMID:38446892	Neon
+Table_05_Specificity_HLA	PXD041227	Mouse NIT-1 beta-cell H-2Kd (Mus musculus, 6 files; 810 PSMs, 0 candidate hits — segregated from human)	PMID:38689020	Neon
+Table_05_Specificity_HLA	PXD070471	CaCo-2 CVB3 10 hpi HLA-I competitive screen (6 files; 1,033,956 usable spectra counted once; 0 targets at 1% q; 161/190 6-gene controls)	PMID:42319920;PRIDE:PXD070471	E09/Astra
+Table_05_Specificity_HLA	GSE237448	Primary human islets 10x snRNA-seq DMSO vs BFA (Millman lab; 1 matched prep, 1.19B spots; XBP1s 43.8%->60.4%; 6INS 39->68; two shared-boundary end-391 sites accounted for net rise (18->50); four unambiguous fell in aggregate (21->18), three rose individually (0->2, 18->6, 2->4, 1->6))	PMID:38956087	E10/Astra

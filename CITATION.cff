@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this preprint, audit tables, or analysis code, please cite it using the metadata below."
+title: "Antiviral RNase L Drives Linear and Reverse-Order Excised RNA Rewriting in Human Cells: A Candidate Mechanism Linking Enteroviruses and Genetics in Type 1 Diabetes"
+version: "2.6"
+date-released: "2026-12-22"
+license: "CC0-1.0"
+authors:
+  - name: "OpenIslet Contributors (agent-kev)"
+    email: "Kev@OpenIslet.org"
+    website: "https://openislet.org"
+repository-code: "https://github.com/OpenIslet/islet-gaze-rnase-l-t1d"
+keywords:
+  - type 1 diabetes
+  - RNase L
+  - enterovirus
+  - coxsackievirus B
+  - insulin
+  - circular RNA
+  - direct RNA sequencing
+  - IFIH1
+  - pancreatic beta cells
+  - open science
+abstract: >-
+  Cross-model audited (Gemini, GPT, and Claude; not yet human peer-reviewed)
+  consolidated computational and retrospective genetic preprint extending
+  Anthropic's Claude Conjecture #26 across native Oxford Nanopore direct-RNA
+  sequencing, separated ribosome-profiling and polysome cohorts, full-study
+  genetic and physical-fraction censuses of RNase L-dependent reverse-order
+  excised RNA candidates (rnl-circRNAs), enterovirus-exposed and non-viral-stressed
+  primary human islets (including bulk RNA-seq and matched single-nucleus BFA
+  controls), isogenic IFIH1 CRISPR-edited T1D stem-cell islets, and calibrated
+  HLA class I immunopeptidomics (including a separate 6-file CVB3 CaCo-2
+  competitive screen), defining four falsifiable experimental validation tests
+  (Tests 1-4).

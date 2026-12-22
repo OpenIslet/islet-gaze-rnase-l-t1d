@@ -1,0 +1,80 @@
+{
+  "controls": {
+    "individual_cutoffs_any_file_ids": [
+      43,
+      59
+    ],
+    "other_selected_human_measurements": [
+      2802,
+      3600
+    ],
+    "pooled_calibration_ids": [
+      42,
+      59
+    ],
+    "six_gene_all_six_files": [
+      102,
+      102
+    ],
+    "six_gene_measurements": [
+      161,
+      190
+    ],
+    "six_gene_one_file": [
+      9,
+      24
+    ]
+  },
+  "hours": 10,
+  "input_count": 50,
+  "input_digest_sha256": "9f044ceed6f2d04bdf76ac183824a2a07cfd5a89b71eb7e04bf08411342e65a3",
+  "missing": [],
+  "per_measurement": {
+    "R1A": 172990,
+    "R1B": 170104,
+    "R2A": 173890,
+    "R2B": 174168,
+    "R3A": 172490,
+    "R3B": 170314
+  },
+  "project": "PXD070471",
+  "project_comparison": "distinct project accession only",
+  "qualified_count_review_required": false,
+  "release_authorized": false,
+  "results": {
+    "exploratory_insulin": {
+      "alternate_targets_at_q01": 0,
+      "decoys": 5,
+      "entered": 2335,
+      "minimum_target_q": null,
+      "resolved_spectra": 5,
+      "targets": 0,
+      "targets_at_q01": 0,
+      "vetoed": 2330
+    },
+    "primary": {
+      "alternate_targets_at_q01": 0,
+      "decoys": 2960,
+      "entered": 257924,
+      "minimum_target_q": 0.3333333333333333,
+      "resolved_spectra": 6889,
+      "targets": 2953,
+      "targets_at_q01": 0,
+      "vetoed": 250990
+    }
+  },
+  "screen_entries": {
+    "exploratory_insulin": {
+      "combined": 2335,
+      "decoy": 1298,
+      "target": 1037
+    },
+    "primary": {
+      "combined": 257924,
+      "decoy": 128999,
+      "target": 128925
+    }
+  },
+  "status": "COUNT_CHECKS_PASS",
+  "usable_spectra": 1033956
+}

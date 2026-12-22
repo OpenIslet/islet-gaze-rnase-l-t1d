@@ -1,0 +1,1016 @@
+{
+  "runs": {
+    "SRR25288244": {
+      "archive_bases": 97142866142,
+      "arm": "DMSO",
+      "expected_segments": 55,
+      "groups": {
+        "extension_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 41093619,
+          "intact_starts": 86822238,
+          "q20_intact_ends": 34386800,
+          "q20_intact_starts": 73138083,
+          "q20_per_million_q20_starts": 0.15040044186,
+          "site_spots": {
+            "full15": 5,
+            "q15": 11,
+            "q20": 11,
+            "q20arm": 11,
+            "spots": 12,
+            "unique15": 11,
+            "unique20": 11
+          },
+          "sites_per_million_starts": 0.138213437898
+        },
+        "family_133": {
+          "distinct_ends": [
+            178,
+            182,
+            208
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 23195218,
+          "intact_starts": 1945346,
+          "q20_intact_ends": 18637373,
+          "q20_intact_starts": 1511396,
+          "q20_per_million_q20_starts": 1.323279934577,
+          "site_spots": {
+            "full15": 2,
+            "q15": 2,
+            "q20": 2,
+            "q20arm": 1,
+            "spots": 5,
+            "unique15": 2,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 2.570236862748
+        },
+        "index_four_unambiguous": {
+          "distinct_ends": [
+            348,
+            382
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 81403839,
+          "intact_starts": 86822238,
+          "q20_intact_ends": 66164701,
+          "q20_intact_starts": 73138083,
+          "q20_per_million_q20_starts": 0.259782581395,
+          "site_spots": {
+            "full15": 0,
+            "q15": 19,
+            "q20": 19,
+            "q20arm": 17,
+            "spots": 21,
+            "unique15": 19,
+            "unique20": 17
+          },
+          "sites_per_million_starts": 0.241873516322
+        },
+        "index_six": {
+          "distinct_ends": [
+            348,
+            382,
+            391
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 115496181,
+          "intact_starts": 86822238,
+          "q20_intact_ends": 94926922,
+          "q20_intact_starts": 73138083,
+          "q20_per_million_q20_starts": 0.492219627906,
+          "site_spots": {
+            "full15": 1,
+            "q15": 35,
+            "q20": 36,
+            "q20arm": 29,
+            "spots": 39,
+            "unique15": 35,
+            "unique20": 29
+          },
+          "sites_per_million_starts": 0.449193673169
+        },
+        "index_two_391_shared": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 34092342,
+          "intact_starts": 86822238,
+          "q20_intact_ends": 28762221,
+          "q20_intact_starts": 73138083,
+          "q20_per_million_q20_starts": 0.232437046511,
+          "site_spots": {
+            "full15": 1,
+            "q15": 16,
+            "q20": 17,
+            "q20arm": 12,
+            "spots": 18,
+            "unique15": 16,
+            "unique20": 12
+          },
+          "sites_per_million_starts": 0.207320156847
+        },
+        "shifted_348_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            348
+          ],
+          "intact_ends": 41093619,
+          "intact_starts": 44580036,
+          "q20_intact_ends": 34386800,
+          "q20_intact_starts": 36955317,
+          "q20_per_million_q20_starts": 5.30370230622,
+          "site_spots": {
+            "full15": 38,
+            "q15": 183,
+            "q20": 196,
+            "q20arm": 174,
+            "spots": 218,
+            "unique15": 183,
+            "unique20": 173
+          },
+          "sites_per_million_starts": 4.890081291096
+        }
+      },
+      "segment_chain_sha256": "f3575ef977cee51f8613e302a9ab445c59206d4b6c9145055ab2708465d726d3",
+      "segments": 55,
+      "sites": {
+        "133_178": {
+          "distinct_ends": [
+            178
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 5814008,
+          "intact_starts": 1945346,
+          "leftmost_and_shared": [
+            133,
+            178,
+            0
+          ],
+          "q20_intact_ends": 4828380,
+          "q20_intact_starts": 1511396,
+          "q20_per_million_q20_starts": 1.323279934577,
+          "site_spots": {
+            "full15": 2,
+            "q15": 2,
+            "q20": 2,
+            "q20arm": 1,
+            "spots": 5,
+            "unique15": 2,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 2.570236862748
+        },
+        "133_182": {
+          "distinct_ends": [
+            182
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 6138459,
+          "intact_starts": 1945346,
+          "leftmost_and_shared": null,
+          "q20_intact_ends": 4053428,
+          "q20_intact_starts": 1511396,
+          "q20_per_million_q20_starts": 0.0,
+          "site_spots": {
+            "full15": 0,
+            "q15": 0,
+            "q20": 0,
+            "q20arm": 0,
+            "spots": 0,
+            "unique15": 0,
+            "unique20": 0
+          },
+          "sites_per_million_starts": 0.0
+        },
+        "133_208": {
+          "distinct_ends": [
+            208
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 11242751,
+          "intact_starts": 1945346,
+          "leftmost_and_shared": null,
+          "q20_intact_ends": 9755565,
+          "q20_intact_starts": 1511396,
+          "q20_per_million_q20_starts": 0.0,
+          "site_spots": {
+            "full15": 0,
+            "q15": 0,
+            "q20": 0,
+            "q20arm": 0,
+            "spots": 0,
+            "unique15": 0,
+            "unique20": 0
+          },
+          "sites_per_million_starts": 0.0
+        },
+        "298_348": {
+          "distinct_ends": [
+            348
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 44580036,
+          "intact_starts": 41581055,
+          "leftmost_and_shared": null,
+          "q20_intact_ends": 36955317,
+          "q20_intact_starts": 38867086,
+          "q20_per_million_q20_starts": 0.0,
+          "site_spots": {
+            "full15": 0,
+            "q15": 0,
+            "q20": 0,
+            "q20arm": 0,
+            "spots": 0,
+            "unique15": 0,
+            "unique20": 0
+          },
+          "sites_per_million_starts": 0.0
+        },
+        "298_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 41093619,
+          "intact_starts": 41581055,
+          "leftmost_and_shared": [
+            298,
+            367,
+            0
+          ],
+          "q20_intact_ends": 34386800,
+          "q20_intact_starts": 38867086,
+          "q20_per_million_q20_starts": 0.257287104055,
+          "site_spots": {
+            "full15": 4,
+            "q15": 10,
+            "q20": 10,
+            "q20arm": 10,
+            "spots": 11,
+            "unique15": 10,
+            "unique20": 10
+          },
+          "sites_per_million_starts": 0.264543552346
+        },
+        "298_382": {
+          "distinct_ends": [
+            382
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 36823803,
+          "intact_starts": 41581055,
+          "leftmost_and_shared": [
+            298,
+            382,
+            0
+          ],
+          "q20_intact_ends": 29209384,
+          "q20_intact_starts": 38867086,
+          "q20_per_million_q20_starts": 0.411659366488,
+          "site_spots": {
+            "full15": 0,
+            "q15": 16,
+            "q20": 16,
+            "q20arm": 15,
+            "spots": 18,
+            "unique15": 16,
+            "unique20": 15
+          },
+          "sites_per_million_starts": 0.432889449294
+        },
+        "298_391": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 34092342,
+          "intact_starts": 41581055,
+          "leftmost_and_shared": [
+            298,
+            391,
+            1
+          ],
+          "q20_intact_ends": 28762221,
+          "q20_intact_starts": 38867086,
+          "q20_per_million_q20_starts": 0.23155839365,
+          "site_spots": {
+            "full15": 1,
+            "q15": 9,
+            "q20": 9,
+            "q20arm": 5,
+            "spots": 9,
+            "unique15": 9,
+            "unique20": 5
+          },
+          "sites_per_million_starts": 0.216444724647
+        },
+        "332_348": {
+          "distinct_ends": [
+            348
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 44580036,
+          "intact_starts": 45241183,
+          "leftmost_and_shared": [
+            332,
+            348,
+            0
+          ],
+          "q20_intact_ends": 36955317,
+          "q20_intact_starts": 34270997,
+          "q20_per_million_q20_starts": 0.058358383913,
+          "site_spots": {
+            "full15": 0,
+            "q15": 2,
+            "q20": 2,
+            "q20arm": 1,
+            "spots": 2,
+            "unique15": 2,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.044207508897
+        },
+        "332_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 41093619,
+          "intact_starts": 45241183,
+          "leftmost_and_shared": [
+            332,
+            367,
+            0
+          ],
+          "q20_intact_ends": 34386800,
+          "q20_intact_starts": 34270997,
+          "q20_per_million_q20_starts": 0.029179191956,
+          "site_spots": {
+            "full15": 1,
+            "q15": 1,
+            "q20": 1,
+            "q20arm": 1,
+            "spots": 1,
+            "unique15": 1,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.022103754449
+        },
+        "332_382": {
+          "distinct_ends": [
+            382
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 36823803,
+          "intact_starts": 45241183,
+          "leftmost_and_shared": [
+            332,
+            382,
+            0
+          ],
+          "q20_intact_ends": 29209384,
+          "q20_intact_starts": 34270997,
+          "q20_per_million_q20_starts": 0.029179191956,
+          "site_spots": {
+            "full15": 0,
+            "q15": 1,
+            "q20": 1,
+            "q20arm": 1,
+            "spots": 1,
+            "unique15": 1,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.022103754449
+        },
+        "332_391": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 34092342,
+          "intact_starts": 45241183,
+          "leftmost_and_shared": [
+            332,
+            391,
+            1
+          ],
+          "q20_intact_ends": 28762221,
+          "q20_intact_starts": 34270997,
+          "q20_per_million_q20_starts": 0.233433535651,
+          "site_spots": {
+            "full15": 0,
+            "q15": 7,
+            "q20": 8,
+            "q20arm": 7,
+            "spots": 9,
+            "unique15": 7,
+            "unique20": 7
+          },
+          "sites_per_million_starts": 0.198933790038
+        },
+        "348_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            348
+          ],
+          "intact_ends": 41093619,
+          "intact_starts": 44580036,
+          "leftmost_and_shared": [
+            346,
+            365,
+            7
+          ],
+          "q20_intact_ends": 34386800,
+          "q20_intact_starts": 36955317,
+          "q20_per_million_q20_starts": 5.30370230622,
+          "site_spots": {
+            "full15": 38,
+            "q15": 183,
+            "q20": 196,
+            "q20arm": 174,
+            "spots": 218,
+            "unique15": 183,
+            "unique20": 173
+          },
+          "sites_per_million_starts": 4.890081291096
+        }
+      },
+      "spots": 545746439,
+      "spots_with_any_panel_call": 13300510,
+      "status": "checked_whole_archive",
+      "transcript_bases": 81861965850,
+      "xbp1": {
+        "all": {
+          "fraction_left": 0.437689969605,
+          "fraction_right": 0.368758002561,
+          "s": 576,
+          "u_left": 740,
+          "u_right": 986
+        },
+        "q20": {
+          "fraction_left": 0.435897435897,
+          "fraction_right": 0.371388301621,
+          "s": 527,
+          "u_left": 682,
+          "u_right": 892
+        }
+      }
+    },
+    "SRR25288246": {
+      "archive_bases": 114173272818,
+      "arm": "BFA",
+      "expected_segments": 65,
+      "groups": {
+        "extension_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 41331117,
+          "intact_starts": 94585778,
+          "q20_intact_ends": 34181483,
+          "q20_intact_starts": 78241130,
+          "q20_per_million_q20_starts": 0.255620030028,
+          "site_spots": {
+            "full15": 6,
+            "q15": 19,
+            "q20": 20,
+            "q20arm": 17,
+            "spots": 22,
+            "unique15": 19,
+            "unique20": 17
+          },
+          "sites_per_million_starts": 0.232593107179
+        },
+        "family_133": {
+          "distinct_ends": [
+            178,
+            182,
+            208
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 34930216,
+          "intact_starts": 3593211,
+          "q20_intact_ends": 26859878,
+          "q20_intact_starts": 2616598,
+          "q20_per_million_q20_starts": 0.382175634163,
+          "site_spots": {
+            "full15": 1,
+            "q15": 1,
+            "q20": 1,
+            "q20arm": 1,
+            "spots": 2,
+            "unique15": 1,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.556605220233
+        },
+        "index_four_unambiguous": {
+          "distinct_ends": [
+            348,
+            382
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 82227687,
+          "intact_starts": 94585778,
+          "q20_intact_ends": 65647768,
+          "q20_intact_starts": 78241130,
+          "q20_per_million_q20_starts": 0.115029013512,
+          "site_spots": {
+            "full15": 3,
+            "q15": 9,
+            "q20": 9,
+            "q20arm": 8,
+            "spots": 18,
+            "unique15": 9,
+            "unique20": 8
+          },
+          "sites_per_million_starts": 0.190303451329
+        },
+        "index_six": {
+          "distinct_ends": [
+            348,
+            382,
+            391
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 115415155,
+          "intact_starts": 94585778,
+          "q20_intact_ends": 93480765,
+          "q20_intact_starts": 78241130,
+          "q20_per_million_q20_starts": 0.690174081075,
+          "site_spots": {
+            "full15": 4,
+            "q15": 50,
+            "q20": 54,
+            "q20arm": 47,
+            "spots": 68,
+            "unique15": 50,
+            "unique20": 47
+          },
+          "sites_per_million_starts": 0.718924149464
+        },
+        "index_two_391_shared": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            298,
+            332
+          ],
+          "intact_ends": 33187468,
+          "intact_starts": 94585778,
+          "q20_intact_ends": 27832997,
+          "q20_intact_starts": 78241130,
+          "q20_per_million_q20_starts": 0.575145067562,
+          "site_spots": {
+            "full15": 1,
+            "q15": 41,
+            "q20": 45,
+            "q20arm": 39,
+            "spots": 50,
+            "unique15": 41,
+            "unique20": 39
+          },
+          "sites_per_million_starts": 0.528620698135
+        },
+        "shifted_348_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            348
+          ],
+          "intact_ends": 41331117,
+          "intact_starts": 45926692,
+          "q20_intact_ends": 34181483,
+          "q20_intact_starts": 37171395,
+          "q20_per_million_q20_starts": 7.317454725603,
+          "site_spots": {
+            "full15": 73,
+            "q15": 258,
+            "q20": 272,
+            "q20arm": 234,
+            "spots": 315,
+            "unique15": 255,
+            "unique20": 229
+          },
+          "sites_per_million_starts": 6.858756559258
+        }
+      },
+      "segment_chain_sha256": "4ffc237b4010503fb8199c6bb09c04854cce35f8e1713959756252a1360e8484",
+      "segments": 65,
+      "sites": {
+        "133_178": {
+          "distinct_ends": [
+            178
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 9251749,
+          "intact_starts": 3593211,
+          "leftmost_and_shared": null,
+          "q20_intact_ends": 7376823,
+          "q20_intact_starts": 2616598,
+          "q20_per_million_q20_starts": 0.0,
+          "site_spots": {
+            "full15": 0,
+            "q15": 0,
+            "q20": 0,
+            "q20arm": 0,
+            "spots": 0,
+            "unique15": 0,
+            "unique20": 0
+          },
+          "sites_per_million_starts": 0.0
+        },
+        "133_182": {
+          "distinct_ends": [
+            182
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 9599943,
+          "intact_starts": 3593211,
+          "leftmost_and_shared": [
+            133,
+            182,
+            0
+          ],
+          "q20_intact_ends": 6011617,
+          "q20_intact_starts": 2616598,
+          "q20_per_million_q20_starts": 0.382175634163,
+          "site_spots": {
+            "full15": 1,
+            "q15": 1,
+            "q20": 1,
+            "q20arm": 1,
+            "spots": 2,
+            "unique15": 1,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.556605220233
+        },
+        "133_208": {
+          "distinct_ends": [
+            208
+          ],
+          "distinct_starts": [
+            133
+          ],
+          "intact_ends": 16078524,
+          "intact_starts": 3593211,
+          "leftmost_and_shared": null,
+          "q20_intact_ends": 13471438,
+          "q20_intact_starts": 2616598,
+          "q20_per_million_q20_starts": 0.0,
+          "site_spots": {
+            "full15": 0,
+            "q15": 0,
+            "q20": 0,
+            "q20arm": 0,
+            "spots": 0,
+            "unique15": 0,
+            "unique20": 0
+          },
+          "sites_per_million_starts": 0.0
+        },
+        "298_348": {
+          "distinct_ends": [
+            348
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 45926692,
+          "intact_starts": 46652733,
+          "leftmost_and_shared": [
+            298,
+            348,
+            0
+          ],
+          "q20_intact_ends": 37171395,
+          "q20_intact_starts": 42890389,
+          "q20_per_million_q20_starts": 0.046630493372,
+          "site_spots": {
+            "full15": 2,
+            "q15": 2,
+            "q20": 2,
+            "q20arm": 2,
+            "spots": 2,
+            "unique15": 2,
+            "unique20": 2
+          },
+          "sites_per_million_starts": 0.042869942903
+        },
+        "298_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 41331117,
+          "intact_starts": 46652733,
+          "leftmost_and_shared": [
+            298,
+            367,
+            0
+          ],
+          "q20_intact_ends": 34181483,
+          "q20_intact_starts": 42890389,
+          "q20_per_million_q20_starts": 0.349728700292,
+          "site_spots": {
+            "full15": 5,
+            "q15": 14,
+            "q20": 15,
+            "q20arm": 12,
+            "spots": 17,
+            "unique15": 14,
+            "unique20": 12
+          },
+          "sites_per_million_starts": 0.364394514679
+        },
+        "298_382": {
+          "distinct_ends": [
+            382
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 36300995,
+          "intact_starts": 46652733,
+          "leftmost_and_shared": [
+            298,
+            382,
+            0
+          ],
+          "q20_intact_ends": 28476373,
+          "q20_intact_starts": 42890389,
+          "q20_per_million_q20_starts": 0.069945740058,
+          "site_spots": {
+            "full15": 1,
+            "q15": 3,
+            "q20": 3,
+            "q20arm": 2,
+            "spots": 6,
+            "unique15": 3,
+            "unique20": 2
+          },
+          "sites_per_million_starts": 0.12860982871
+        },
+        "298_391": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            298
+          ],
+          "intact_ends": 33187468,
+          "intact_starts": 46652733,
+          "leftmost_and_shared": [
+            298,
+            391,
+            1
+          ],
+          "q20_intact_ends": 27832997,
+          "q20_intact_starts": 42890389,
+          "q20_per_million_q20_starts": 0.839348880701,
+          "site_spots": {
+            "full15": 1,
+            "q15": 32,
+            "q20": 36,
+            "q20arm": 30,
+            "spots": 39,
+            "unique15": 32,
+            "unique20": 30
+          },
+          "sites_per_million_starts": 0.835963886617
+        },
+        "332_348": {
+          "distinct_ends": [
+            348
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 45926692,
+          "intact_starts": 47933045,
+          "leftmost_and_shared": [
+            332,
+            348,
+            0
+          ],
+          "q20_intact_ends": 37171395,
+          "q20_intact_starts": 35350741,
+          "q20_per_million_q20_starts": 0.028287950173,
+          "site_spots": {
+            "full15": 0,
+            "q15": 1,
+            "q20": 1,
+            "q20arm": 1,
+            "spots": 4,
+            "unique15": 1,
+            "unique20": 1
+          },
+          "sites_per_million_starts": 0.083449737024
+        },
+        "332_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 41331117,
+          "intact_starts": 47933045,
+          "leftmost_and_shared": [
+            332,
+            367,
+            0
+          ],
+          "q20_intact_ends": 34181483,
+          "q20_intact_starts": 35350741,
+          "q20_per_million_q20_starts": 0.141439750867,
+          "site_spots": {
+            "full15": 1,
+            "q15": 5,
+            "q20": 5,
+            "q20arm": 5,
+            "spots": 5,
+            "unique15": 5,
+            "unique20": 5
+          },
+          "sites_per_million_starts": 0.10431217128
+        },
+        "332_382": {
+          "distinct_ends": [
+            382
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 36300995,
+          "intact_starts": 47933045,
+          "leftmost_and_shared": [
+            332,
+            382,
+            0
+          ],
+          "q20_intact_ends": 28476373,
+          "q20_intact_starts": 35350741,
+          "q20_per_million_q20_starts": 0.08486385052,
+          "site_spots": {
+            "full15": 0,
+            "q15": 3,
+            "q20": 3,
+            "q20arm": 3,
+            "spots": 6,
+            "unique15": 3,
+            "unique20": 3
+          },
+          "sites_per_million_starts": 0.125174605536
+        },
+        "332_391": {
+          "distinct_ends": [
+            391
+          ],
+          "distinct_starts": [
+            332
+          ],
+          "intact_ends": 33187468,
+          "intact_starts": 47933045,
+          "leftmost_and_shared": [
+            332,
+            391,
+            1
+          ],
+          "q20_intact_ends": 27832997,
+          "q20_intact_starts": 35350741,
+          "q20_per_million_q20_starts": 0.25459155156,
+          "site_spots": {
+            "full15": 0,
+            "q15": 9,
+            "q20": 9,
+            "q20arm": 9,
+            "spots": 11,
+            "unique15": 9,
+            "unique20": 9
+          },
+          "sites_per_million_starts": 0.229486776815
+        },
+        "348_367": {
+          "distinct_ends": [
+            367
+          ],
+          "distinct_starts": [
+            348
+          ],
+          "intact_ends": 41331117,
+          "intact_starts": 45926692,
+          "leftmost_and_shared": [
+            346,
+            365,
+            7
+          ],
+          "q20_intact_ends": 34181483,
+          "q20_intact_starts": 37171395,
+          "q20_per_million_q20_starts": 7.317454725603,
+          "site_spots": {
+            "full15": 73,
+            "q15": 258,
+            "q20": 272,
+            "q20arm": 234,
+            "spots": 315,
+            "unique15": 255,
+            "unique20": 229
+          },
+          "sites_per_million_starts": 6.858756559258
+        }
+      },
+      "spots": 641422881,
+      "spots_with_any_panel_call": 12501057,
+      "status": "checked_whole_archive",
+      "transcript_bases": 96213432150,
+      "xbp1": {
+        "all": {
+          "fraction_left": 0.604010025063,
+          "fraction_right": 0.544018058691,
+          "s": 482,
+          "u_left": 316,
+          "u_right": 404
+        },
+        "q20": {
+          "fraction_left": 0.601360544218,
+          "fraction_right": 0.551810237203,
+          "s": 442,
+          "u_left": 293,
+          "u_right": 359
+        }
+      }
+    }
+  },
+  "site_spots": "sum over keys, repeated spot membership possible",
+  "status": "verified_pair",
+  "study": "GSE237448",
+  "unit": "single-nucleus libraries from one matched source"
+}

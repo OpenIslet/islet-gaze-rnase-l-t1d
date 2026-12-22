@@ -1,0 +1,99 @@
+{
+  "n_completed": 27,
+  "n_wt_activated": 9,
+  "n_control_ko_bsa_rnasea": 18,
+  "wt_act_circAA_sum": 2269,
+  "ctl_circAA_sum": 9,
+  "wt_act_circAAAB_sum": 5547,
+  "ctl_circAAAB_sum": 84,
+  "wt_act_circXX_sum": 572,
+  "ctl_circXX_sum": 1468,
+  "wt_act_intact_sum": 24175897,
+  "ctl_intact_sum": 75036771,
+  "complete_separation_all": true,
+  "complete_separation_within_platform": true,
+  "unrestricted_1sided_p": "1/4686825 (2.134e-07)",
+  "within_platform_blocked_1sided_p": "1/542640 (1.843e-06)",
+  "novaseq50_only": {
+    "n_wt_act": 5,
+    "n_ctl": 15,
+    "wt_act_circAA": 1490,
+    "ctl_circAA": 5,
+    "wt_act_circXX": 382,
+    "ctl_circXX": 1215,
+    "wt_act_intact": 20636478,
+    "ctl_intact": 67898817,
+    "ns50_1sided_p": "1/15504 (6.450e-05)"
+  },
+  "reciprocal_del_circ_nulls": {
+    "SRR26186551": {
+      "label": "WT_PIC_1_HS75",
+      "seed": 42,
+      "n_perm": 2000,
+      "obs_exact_AAAB": 12,
+      "nullA_mean": 4.058,
+      "nullA_p": 0.0005,
+      "nullB_mean": 0.269,
+      "nullB_p": 0.0005,
+      "exact_matches": [
+        "EEF1A1:750-889",
+        "EEF1A1:889-1068",
+        "EEF1A1:889-1098",
+        "FTL:285-534",
+        "FTL:534-693",
+        "FTL:534-726",
+        "RPL23:194-407",
+        "RPL37A:118-243",
+        "RPS17:227-411",
+        "RPS2:404-561",
+        "RPS6:244-486",
+        "RPS9:239-459"
+      ]
+    },
+    "SRR26186555": {
+      "label": "WT_25A_2_HS75",
+      "seed": 42,
+      "n_perm": 2000,
+      "obs_exact_AAAB": 6,
+      "nullA_mean": 1.94,
+      "nullA_p": 0.005997,
+      "nullB_mean": 0.1695,
+      "nullB_p": 0.0005,
+      "exact_matches": [
+        "ACTB:490-720",
+        "EEF1A1:750-889",
+        "FTL:589-693",
+        "GAPDH:353-580",
+        "GAPDH:579-823",
+        "RPS19:196-371"
+      ]
+    },
+    "SRR28561880": {
+      "label": "WT_PIC_3_NS50",
+      "seed": 42,
+      "n_perm": 2000,
+      "obs_exact_AAAB": 2,
+      "nullA_mean": 1.2495,
+      "nullA_p": 0.24038,
+      "nullB_mean": 0.0555,
+      "nullB_p": 0.001499,
+      "exact_matches": [
+        "RPS14:122-241",
+        "RPSA:494-596"
+      ]
+    },
+    "SRR28561882": {
+      "label": "WT_25A_4_NS50",
+      "seed": 42,
+      "n_perm": 2000,
+      "obs_exact_AAAB": 1,
+      "nullA_mean": 1.0425,
+      "nullA_p": 0.667166,
+      "nullB_mean": 0.1505,
+      "nullB_p": 0.138931,
+      "exact_matches": [
+        "RPL13A:43-161"
+      ]
+    }
+  }
+}

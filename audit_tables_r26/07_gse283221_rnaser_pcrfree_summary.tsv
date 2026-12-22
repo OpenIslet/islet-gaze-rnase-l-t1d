@@ -1,0 +1,3 @@
+acc	sample	condition	total_pairs	rphk_intact	del_AA	del_AB	del_XX	circ_AA_rows	circ_AA_uniq_intervals	circ_AB	circ_XX	min_len	max_len	arm_ge25	mm0	arm_ge25_and_mm0	exact_ov_GSE244125_allWT_rows	exact_ov_GSE244125_allWT_intervals
+SRR31559204	A549_H1N1_12h_RNaseR_PCRfree	H1N1_12h	21831151	40233	10	20	4	21	16	14	8	145	289	19	17	15	8	5
+SRR31559203	A549_H1N1_24h_RNaseR_PCRfree	H1N1_24h	27249523	23265	12	24	10	31	25	51	17	126	298	26	24	20	11	10

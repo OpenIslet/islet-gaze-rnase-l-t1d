@@ -1,0 +1,880 @@
+{
+  "burke_2019_rnasel": {
+    "pmid": "31494035",
+    "pmc": "PMC6754297",
+    "doi": "10.1016/j.molcel.2019.07.029",
+    "authors": [
+      "Burke JM",
+      "Moon SL",
+      "Matheny T"
+    ],
+    "title": "RNase L Reprograms Translation by Widespread mRNA Turnover Escaped by Antiviral mRNAs.",
+    "journal": "Mol Cell",
+    "pubdate": "2019 Sep 19"
+  },
+  "burke_2024_rnasel": {
+    "pmid": "41758647",
+    "pmc": "PMC12330700",
+    "doi": "10.1016/j.celrep.2026.116924",
+    "authors": [
+      "Watkins JM",
+      "Douglas CJ",
+      "Cusic R"
+    ],
+    "title": "RNase L regulates the antiviral proteome by accelerating mRNA decay, inhibiting nuclear mRNA export, and repressing transcription.",
+    "journal": "Cell Rep",
+    "pubdate": "2026 Mar 24"
+  },
+  "millman_cvb3_2025": {
+    "pmid": "40892543",
+    "pmc": "PMC12655612",
+    "doi": "10.1016/j.celrep.2025.116211",
+    "authors": [
+      "Veronese-Paniagua DA",
+      "Maestas MM",
+      "Hernandez-Rincon DC"
+    ],
+    "title": "Coxsackievirus B infection invokes unique cell-type-specific responses in primary human pancreatic islets.",
+    "journal": "Cell Rep",
+    "pubdate": "2025 Sep 23"
+  },
+  "millman_review_2025": {
+    "pmid": "41480350",
+    "pmc": "PMC12753326",
+    "doi": "10.3389/fendo.2025.1734431",
+    "authors": [
+      "Veronese-Paniagua DA",
+      "Millman JR"
+    ],
+    "title": "The perfect storm: unraveling the interplay of genetic predisposition and viral triggers in type 1 diabetes pathogenesis.",
+    "journal": "Front Endocrinol (Lausanne)",
+    "pubdate": "2025"
+  },
+  "kracht_insdrip_2017": {
+    "pmid": "28263308",
+    "pmc": "",
+    "doi": "10.1038/nm.4289",
+    "authors": [
+      "Kracht MJ",
+      "van Lummel M",
+      "Nikolic T"
+    ],
+    "title": "Autoimmunity against a defective ribosomal insulin gene product in type 1 diabetes.",
+    "journal": "Nat Med",
+    "pubdate": "2017 Apr"
+  },
+  "carre_mallone_hlab_2025": {
+    "pmid": "39824805",
+    "pmc": "PMC11748642",
+    "doi": "10.1038/s41467-025-55908-9",
+    "authors": [
+      "Carr\u00e9 A",
+      "Samassa F",
+      "Zhou Z"
+    ],
+    "title": "Interferon-\u03b1 promotes HLA-B-restricted presentation of conventional and alternative antigens in human pancreatic \u03b2-cells.",
+    "journal": "Nat Commun",
+    "pubdate": "2025 Jan 17"
+  },
+  "nejentsev_ifih1_2009": {
+    "pmid": "19264985",
+    "pmc": "PMC2707798",
+    "doi": "10.1126/science.1167728",
+    "authors": [
+      "Nejentsev S",
+      "Walker N",
+      "Riches D"
+    ],
+    "title": "Rare variants of IFIH1, a gene implicated in antiviral responses, protect against type 1 diabetes.",
+    "journal": "Science",
+    "pubdate": "2009 Apr 17"
+  },
+  "field_oas1_2005": {
+    "pmid": "15855350",
+    "pmc": "",
+    "doi": "10.2337/diabetes.54.5.1588",
+    "authors": [
+      "Field LL",
+      "Bonnevie-Nielsen V",
+      "Pociot F"
+    ],
+    "title": "OAS1 splice site polymorphism controlling antiviral enzyme activity influences susceptibility to type 1 diabetes.",
+    "journal": "Diabetes",
+    "pubdate": "2005 May"
+  },
+  "nagler_calu3_2021": {
+    "pmid": "34166618",
+    "pmc": "PMC8185308",
+    "doi": "10.1016/j.celrep.2021.109305",
+    "authors": [
+      "Nagler A",
+      "Kalaora S",
+      "Barbolin C"
+    ],
+    "title": "Identification of presented SARS-CoV-2 HLA class I and HLA class II peptides using HLA peptidomics.",
+    "journal": "Cell Rep",
+    "pubdate": "2021 Jun 29"
+  },
+  "burgess_erp125915_2021": {
+    "pmid": "34168039",
+    "pmc": "PMC8247602",
+    "doi": "10.1101/gad.348320.121",
+    "authors": [
+      "Burgess HM",
+      "Depledge DP",
+      "Thompson L"
+    ],
+    "title": "Targeting the m(6)A RNA modification pathway blocks SARS-CoV-2 and HCoV-OC43 replication.",
+    "journal": "Genes Dev",
+    "pubdate": "2021 Jul 1"
+  },
+  "robertson_prjna1269731": {
+    "pmid": "41748288",
+    "pmc": "PMC13182608",
+    "doi": "10.1261/rna.080699.125",
+    "authors": [
+      "Karasik A",
+      "Jones GD",
+      "Guydosh NR"
+    ],
+    "title": "Stalled translation on transcripts cleaved by RNase L activates signaling important for innate immunity.",
+    "journal": "RNA",
+    "pubdate": "2026 May 18"
+  },
+  "izumi_tyk2_t1d": {
+    "pmid": "26239055",
+    "pmc": "",
+    "doi": "10.2337/db15-0362",
+    "authors": [
+      "Marroqui L",
+      "Dos Santos RS",
+      "Fl\u00f8yel T"
+    ],
+    "title": "TYK2, a Candidate Gene for Type 1 Diabetes, Modulates Apoptosis and the Innate Immune Response in Human Pancreatic \u03b2-Cells.",
+    "journal": "Diabetes",
+    "pubdate": "2015 Nov"
+  },
+  "popow_rtcb_2011": {
+    "pmid": "21311021",
+    "pmc": "",
+    "doi": "10.1126/science.1197847",
+    "authors": [
+      "Popow J",
+      "Englert M",
+      "Weitzer S"
+    ],
+    "title": "HSPC117 is the essential subunit of a human tRNA splicing ligase complex.",
+    "journal": "Science",
+    "pubdate": "2011 Feb 11"
+  },
+  "barrett_t1d_gwas_2009": {
+    "pmid": "19430480",
+    "pmc": "PMC2889014",
+    "doi": "10.1038/ng.381",
+    "authors": [
+      "Barrett JC",
+      "Clayton DG",
+      "Concannon P"
+    ],
+    "title": "Genome-wide association study and meta-analysis find that over 40 loci affect risk of type 1 diabetes.",
+    "journal": "Nat Genet",
+    "pubdate": "2009 Jun"
+  },
+  "robertson_rs689_ins": {
+    "pmid": "15220214",
+    "pmc": "",
+    "doi": "10.2337/diabetes.53.7.1884",
+    "authors": [
+      "Barratt BJ",
+      "Payne F",
+      "Lowe CE"
+    ],
+    "title": "Remapping the insulin gene/IDDM2 locus in type 1 diabetes.",
+    "journal": "Diabetes",
+    "pubdate": "2004 Jul"
+  },
+  "krogvold_divid_2015": {
+    "pmid": "37789144",
+    "pmc": "PMC10667091",
+    "doi": "10.1038/s41591-023-02576-1",
+    "authors": [
+      "Krogvold L",
+      "Mynarek IM",
+      "Ponzi E"
+    ],
+    "title": "Pleconaril and ribavirin in new-onset type 1 diabetes: a phase 2 randomized trial.",
+    "journal": "Nat Med",
+    "pubdate": "2023 Nov"
+  },
+  "richardson_npod_2009": {
+    "pmid": "19266182",
+    "pmc": "",
+    "doi": "10.1007/s00125-009-1276-0",
+    "authors": [
+      "Richardson SJ",
+      "Willcox A",
+      "Bone AJ"
+    ],
+    "title": "The prevalence of enteroviral capsid protein vp1 immunostaining in pancreatic islets in human type 1 diabetes.",
+    "journal": "Diabetologia",
+    "pubdate": "2009 Jun"
+  },
+  "lu_rtcb_xbp1_2014": {
+    "pmid": "25087875",
+    "pmc": "PMC4156904",
+    "doi": "10.1016/j.molcel.2014.06.032",
+    "authors": [
+      "Lu Y",
+      "Liang FX",
+      "Wang X"
+    ],
+    "title": "A synthetic biology approach identifies the mammalian UPR RNA ligase RtcB.",
+    "journal": "Mol Cell",
+    "pubdate": "2014 Sep 4"
+  },
+  "weingarten_gabbay_cell_2021": {
+    "pmid": "34171305",
+    "pmc": "PMC8173604",
+    "doi": "10.1016/j.cell.2021.05.046",
+    "authors": [
+      "Weingarten-Gabbay S",
+      "Klaeger S",
+      "Sarkizova S"
+    ],
+    "title": "Profiling SARS-CoV-2 HLA-I peptidome reveals T\u00a0cell epitopes from out-of-frame ORFs.",
+    "journal": "Cell",
+    "pubdate": "2021 Jul 22"
+  },
+  "delong_hips_2016": {
+    "pmid": "26912858",
+    "pmc": "PMC4884646",
+    "doi": "10.1126/science.aad2791",
+    "authors": [
+      "Delong T",
+      "Wiles TA",
+      "Baker RL"
+    ],
+    "title": "Pathogenic CD4 T cells in type 1 diabetes recognize epitopes formed by peptide fusion.",
+    "journal": "Science",
+    "pubdate": "2016 Feb 12"
+  },
+  "rodriguez_calvo_t1d_2021": {
+    "pmid": "40090995",
+    "pmc": "PMC12069150",
+    "doi": "10.1007/s00125-025-06384-9",
+    "authors": [
+      "Rodriguez-Calvo T",
+      "Laiho JE",
+      "Oikarinen M"
+    ],
+    "title": "Enterovirus VP1 protein and HLA class I hyperexpression in pancreatic islet cells of organ donors with type 1 diabetes.",
+    "journal": "Diabetologia",
+    "pubdate": "2025 Jun"
+  },
+  "donovan_rnasel_2017": {
+    "pmid": "31494033",
+    "pmc": "PMC6754276",
+    "doi": "10.1016/j.molcel.2019.07.027",
+    "authors": [
+      "Rath S",
+      "Prangley E",
+      "Donovan J"
+    ],
+    "title": "Concerted 2-5A-Mediated mRNA Decay and Transcription Reprogram Protein Synthesis in the dsRNA Response.",
+    "journal": "Mol Cell",
+    "pubdate": "2019 Sep 19"
+  },
+  "erp138297_pus7_sars2": {
+    "pmid": "38028201",
+    "pmc": "PMC10630655",
+    "doi": "10.1016/j.omtn.2023.102052",
+    "authors": [
+      "Giambruno R",
+      "Zacco E",
+      "Ugolini C"
+    ],
+    "title": "Unveiling the role of PUS7-mediated pseudouridylation in host protein interactions specific for the SARS-CoV-2 RNA genome.",
+    "journal": "Mol Ther Nucleic Acids",
+    "pubdate": "2023 Dec 12"
+  },
+  "krogvold_divid_2015_orig": {
+    "pmid": "25422108",
+    "pmc": "",
+    "doi": "10.2337/db14-1370",
+    "authors": [
+      "Krogvold L",
+      "Edwin B",
+      "Buanes T"
+    ],
+    "title": "Detection of a low-grade enteroviral infection in the islets of langerhans of living patients newly diagnosed with type 1 diabetes.",
+    "journal": "Diabetes",
+    "pubdate": "2015 May"
+  },
+  "huang_rnasel_structure_2014": {
+    "pmid": "24462203",
+    "pmc": "PMC3974923",
+    "doi": "10.1016/j.molcel.2013.12.025",
+    "authors": [
+      "Huang H",
+      "Zeqiraj E",
+      "Dong B"
+    ],
+    "title": "Dimeric structure of pseudokinase RNase L bound to 2-5A reveals a basis for interferon-induced antiviral activity.",
+    "journal": "Mol Cell",
+    "pubdate": "2014 Jan 23"
+  },
+  "colli_eizirik_ifna_2020": {
+    "pmid": "32444635",
+    "pmc": "PMC7244579",
+    "doi": "10.1038/s41467-020-16327-0",
+    "authors": [
+      "Colli ML",
+      "Ramos-Rodr\u00edguez M",
+      "Nakayasu ES"
+    ],
+    "title": "An integrated multi-omics approach identifies the landscape of interferon-\u03b1-mediated responses of human pancreatic beta cells.",
+    "journal": "Nat Commun",
+    "pubdate": "2020 May 22"
+  },
+  "li_weiss_adar1_pnas_2017": {
+    "pmid": "28362255",
+    "pmc": "PMC5404912",
+    "doi": "10.7554/eLife.25687",
+    "authors": [
+      "Li Y",
+      "Banerjee S",
+      "Goldstein SA"
+    ],
+    "title": "Ribonuclease L mediates the cell-lethal phenotype of double-stranded RNA editing enzyme ADAR1 deficiency in a human cell line.",
+    "journal": "Elife",
+    "pubdate": "2017 Mar 31"
+  },
+  "karasik_2024_cellrep_gse244125": {
+    "pmid": "38823018",
+    "doi": "10.1016/j.celrep.2024.114287",
+    "title": "Endonucleolytic RNA cleavage drives changes in gene expression during the innate immune response.",
+    "authors": [
+      "Karasik A",
+      "Lorenzi HA",
+      "DePass AV",
+      "Guydosh NR"
+    ],
+    "journal": "Cell Rep",
+    "pubdate": "2024 Jun 25",
+    "volume": "43",
+    "issue": "6",
+    "pages": "114287"
+  },
+  "srp646980_aharibo_endoc": {
+    "pmid": "43164974",
+    "doi": "10.1007/s00125-026-06941-w",
+    "title": "Long non-coding RNAs as a novel source of beta cell autoantigens in type 1 diabetes.",
+    "authors": [
+      "Mentxaka-Salgado J",
+      "Callebaut A",
+      "Garcia-Etxebarria K",
+      "Bergara-Muguruza L",
+      "Pascual-Gonz\u00e1lez I",
+      "Jones AR",
+      "Li KT",
+      "Rojas-M\u00e1rquez H",
+      "Castellanos-Rubio A",
+      "James EA",
+      "Santin I"
+    ],
+    "journal": "Diabetologia",
+    "pubdate": "2026 Dec 10",
+    "volume": "",
+    "issue": "",
+    "pages": ""
+  },
+  "yang_2024_gse247806_cvb4": {
+    "pmid": "39232561",
+    "pmc": "PMC11546835",
+    "doi": "10.1016/j.stem.2024.08.007",
+    "authors": [
+      "Yang L",
+      "Han Y",
+      "Zhang T",
+      "Dong X",
+      "Ge J",
+      "Roy A",
+      "Zhu J",
+      "Lu T",
+      "Jeya Vandana J",
+      "de Silva N",
+      "Robertson CC",
+      "Xiang JZ",
+      "Pan C",
+      "Sun Y",
+      "Que J",
+      "Evans T",
+      "Liu C",
+      "Wang W",
+      "Naji A",
+      "Parker SCJ",
+      "Schwartz RE",
+      "Chen S"
+    ],
+    "title": "Human vascularized macrophage-islet organoids to model immune-mediated pancreatic \u03b2 cell pyroptosis upon viral infection.",
+    "journal": "Cell Stem Cell",
+    "pubdate": "2024 Nov 7",
+    "volume": "31",
+    "issue": "11",
+    "pages": "1612-1629.e8"
+  },
+  "gse308596_h1n1_ns1_drs": {
+    "pmid": "41066792",
+    "pmc": "PMC12557831",
+    "doi": "10.1080/22221751.2025.2572761",
+    "authors": [
+      "Liao Y",
+      "Liu J",
+      "Wang P",
+      "Mok BW",
+      "Chen H"
+    ],
+    "title": "Influenza NS1 drives N(6)-methyladenosine (m(6)A)-mediated autoregulation of viral mRNA splicing.",
+    "journal": "Emerg Microbes Infect",
+    "pubdate": "2025 Dec",
+    "volume": "14",
+    "issue": "1",
+    "pages": "2572761"
+  },
+  "gse278756_endoc_cvb4": {
+    "pmid": "39697323",
+    "pmc": "PMC11652211",
+    "doi": "10.3389/fimmu.2024.1414894",
+    "authors": [
+      "Lalani S",
+      "Knudsen J",
+      "Kenney J",
+      "Hober D",
+      "DiPersio CM",
+      "Gerber A"
+    ],
+    "title": "A novel microRNA promotes coxsackievirus B4 infection of pancreatic \u03b2 cells.",
+    "journal": "Front Immunol",
+    "pubdate": "2024",
+    "volume": "15",
+    "issue": "",
+    "pages": "1414894"
+  },
+  "millman_2024_gse237448_stress": {
+    "pmid": "38956087",
+    "pmc": "PMC11220140",
+    "doi": "10.1038/s41467-024-49724-w",
+    "authors": [
+      "Maestas MM",
+      "Ishahak M",
+      "Augsornworawat P",
+      "Veronese-Paniagua DA",
+      "Maxwell KG",
+      "Velazco-Cruz L",
+      "Marquez E",
+      "Sun J",
+      "Shunkarova M",
+      "Gale SE",
+      "Urano F",
+      "Millman JR"
+    ],
+    "title": "Identification of unique cell type responses in pancreatic islets to stress.",
+    "journal": "Nat Commun",
+    "pubdate": "2024 Jul 2",
+    "volume": "15",
+    "issue": "1",
+    "pages": "5567"
+  },
+  "vecchio_2024_pxd042711_cvb": {
+    "pmid": "38446892",
+    "pmc": "PMC10917340",
+    "doi": "10.1126/sciadv.adl1122",
+    "authors": [
+      "Vecchio F",
+      "Carr\u00e9 A",
+      "Korenkov D",
+      "Zhou Z",
+      "Apaolaza P",
+      "Tuomela S",
+      "Burgos-Morales O",
+      "Snowhite I",
+      "Perez-Hernandez J",
+      "Brandao B",
+      "Afonso G",
+      "Halliez C",
+      "Kaddis J",
+      "Kent SC",
+      "Nakayama M",
+      "Richardson SJ",
+      "Vinh J",
+      "Verdier Y",
+      "Laiho J",
+      "Scharfmann R",
+      "Solimena M",
+      "Marinicova Z",
+      "Bismuth E",
+      "Lucidarme N",
+      "Sanchez J",
+      "Bustamante C",
+      "Gomez P",
+      "Buus S",
+      "nPOD-Virus Working Group",
+      "You S",
+      "Pugliese A",
+      "Hyoty H",
+      "Rodriguez-Calvo T",
+      "Flodstrom-Tullberg M",
+      "Mallone R"
+    ],
+    "title": "Coxsackievirus infection induces direct pancreatic \u03b2 cell killing but poor antiviral CD8(+) T cell responses.",
+    "journal": "Sci Adv",
+    "pubdate": "2024 Mar 8",
+    "volume": "10",
+    "issue": "10",
+    "pages": "eadl1122",
+    "pride_accession": "PXD042711"
+  },
+  "chiou_2021_t1d_gwas": {
+    "pmid": "34012112",
+    "pmc": "PMC10560508",
+    "doi": "10.1038/s41586-021-03552-w",
+    "authors": [
+      "Chiou J",
+      "Geusz RJ",
+      "Okino ML",
+      "Han JY",
+      "Miller M",
+      "Melton R",
+      "Beebe E",
+      "Benaglio P",
+      "Huang S",
+      "Korgaonkar K",
+      "Heller S",
+      "Kleger A",
+      "Preissl S",
+      "Gorkin DU",
+      "Sander M",
+      "Gaulton KJ"
+    ],
+    "title": "Interpreting type 1 diabetes risk with genetics and single-cell epigenomics.",
+    "journal": "Nature",
+    "pubdate": "2021 Jun",
+    "volume": "594",
+    "issue": "7863",
+    "pages": "398-402"
+  },
+  "undlien_1995_ins_iddm2": {
+    "pmid": "7789624",
+    "pmc": "",
+    "doi": "10.2337/diab.44.6.620",
+    "authors": [
+      "Undlien DE",
+      "Bennett ST",
+      "Todd JA",
+      "Akselsen HE",
+      "Ik\u00e4heimo I",
+      "Reijonen H",
+      "Knip M",
+      "Thorsby E",
+      "R\u00f8nningen KS"
+    ],
+    "title": "Insulin gene region-encoded susceptibility to IDDM maps upstream of the insulin gene.",
+    "journal": "Diabetes",
+    "pubdate": "1995 Jun",
+    "volume": "44",
+    "issue": "6",
+    "pages": "620-5"
+  },
+  "dremel_2025_emboj_rtcb_circ": {
+    "pmid": "40033018",
+    "pmc": "PMC12000468",
+    "doi": "10.1038/s44318-025-00398-0",
+    "authors": [
+      "Dremel SE",
+      "Koparde VN",
+      "Arbuckle JH",
+      "Hogan CH",
+      "Kristie TM",
+      "Krug LT",
+      "Conrad NK",
+      "Ziegelbauer JM"
+    ],
+    "title": "Noncanonical circRNA biogenesis driven by alpha and gamma herpesviruses.",
+    "journal": "EMBO J",
+    "pubdate": "2025 Apr",
+    "volume": "44",
+    "issue": "8",
+    "pages": "2323-2352"
+  },
+  "roulstone_2025_pxd036559_reovirus": {
+    "pmid": "40413207",
+    "pmc": "PMC12103499",
+    "doi": "10.1038/s41467-025-60133-5",
+    "authors": [
+      "Roulstone V",
+      "Kyula-Currie J",
+      "Wright J",
+      "Patin EC",
+      "Dean I",
+      "Yu L",
+      "Barreiro-Alonso A",
+      "Melake M",
+      "Choudhary J",
+      "Elliott R",
+      "Lord CJ",
+      "Mansfield D",
+      "Matthews N",
+      "Chauhan R",
+      "Jennings V",
+      "Chan Wah Hak C",
+      "Baldock H",
+      "Butera F",
+      "Appleton E",
+      "Nenclares P",
+      "Pedersen M",
+      "Foo S",
+      "Wongariyapak A",
+      "Rullan A",
+      "Tenev T",
+      "Meier P",
+      "Vile R",
+      "Pandha H",
+      "Melcher A",
+      "McLaughlin M",
+      "Harrington KJ"
+    ],
+    "title": "Palbociclib and dsRNA sensor co-operate to enhance anti-cancer effects through ER stress and modulation of immune evasion.",
+    "journal": "Nat Commun",
+    "pubdate": "2025 May 25",
+    "volume": "16",
+    "issue": "1",
+    "pages": "4855",
+    "pride_accession": "PXD036559"
+  },
+  "gamble_1969_bmj": {
+    "pmid": "5811681",
+    "doi": "10.1136/bmj.3.5671.627",
+    "authors": [
+      "Gamble DR",
+      "Kinsley ML",
+      "FitzGerald MG",
+      "Bolton R",
+      "Taylor KW"
+    ],
+    "title": "Viral antibodies in diabetes mellitus.",
+    "journal": "Br Med J",
+    "pubdate": "1969 Sep 13",
+    "volume": "3",
+    "pages": "627-30"
+  },
+  "liu_2019_cell_circrna": {
+    "pmid": "31031002",
+    "pmc": "",
+    "doi": "10.1016/j.cell.2019.03.046",
+    "authors": [
+      "Liu CX",
+      "Li X",
+      "Nan F",
+      "et al."
+    ],
+    "title": "Structure and Degradation of Circular RNAs Regulate PKR Activation in Innate Immunity.",
+    "journal": "Cell",
+    "volume": "177",
+    "pages": "865-880.e21",
+    "pubdate": "2019 May 2"
+  },
+  "walters_2025_diabetes_nuorf": {
+    "pmid": "40896833",
+    "pmc": "PMC12645175",
+    "doi": "10.2337/db24-0527",
+    "authors": [
+      "Walters K",
+      "Castro-Gutierrez R",
+      "Sarkar S",
+      "et al."
+    ],
+    "title": "Proteogenomic Discovery of Novel Open Reading Frames With HLA Immune Presentation on Human \u03b2-Cells.",
+    "journal": "Diabetes",
+    "volume": "74",
+    "pages": "2322-2336",
+    "pubdate": "2025 Dec 1"
+  },
+  "wang_2024_cmi_otub2": {
+    "pmid": "38689020",
+    "pmc": "PMC11143349",
+    "doi": "10.1038/s41423-024-01150-0",
+    "authors": [
+      "Wang L",
+      "Yang S",
+      "Zhu G",
+      "et al."
+    ],
+    "title": "Immunopeptidome mining reveals a novel ERS-induced target in T1D.",
+    "journal": "Cell Mol Immunol",
+    "volume": "21",
+    "pages": "604-619",
+    "pubdate": "2024 Jun"
+  },
+  "gonzalez_duque_2018_cellmetab": {
+    "pmid": "30078552",
+    "pmc": "",
+    "doi": "10.1016/j.cmet.2018.07.007",
+    "authors": [
+      "Gonzalez-Duque S",
+      "Azoury ME",
+      "Colli ML",
+      "et al."
+    ],
+    "title": "Conventional and Neo-antigenic Peptides Presented by \u03b2 Cells Are Targeted by Circulating Na\u00efve CD8+ T Cells in Type 1 Diabetic and Healthy Donors.",
+    "journal": "Cell Metab",
+    "volume": "28",
+    "pages": "946-960.e6",
+    "pubdate": "2018 Dec 4"
+  },
+  "bone_2020_diabetes_gse152615": {
+    "pmid": "32820009",
+    "doi": "10.2337/db20-0636",
+    "authors": [
+      "Bone RN",
+      "Oyebamiji O",
+      "Talware S",
+      "Selvaraj S",
+      "Krishnan P",
+      "Syed F",
+      "Wu H",
+      "Evans-Molina C"
+    ],
+    "title": "A Computational Approach for Defining a Signature of \u03b2-Cell Golgi Stress in Diabetes.",
+    "journal": "Diabetes",
+    "pubdate": "2020 Nov",
+    "volume": "69",
+    "pages": "2364-2376"
+  },
+  "sokolowski_2024_cellmetab_gse251911": {
+    "pmid": "39383866",
+    "doi": "10.1016/j.cmet.2024.09.006",
+    "authors": [
+      "Sokolowski EK",
+      "Kursawe R",
+      "Selvam V",
+      "Bhuiyan RM",
+      "Thibodeau A",
+      "Zhao C",
+      "Spracklen CN",
+      "Ucar D",
+      "Stitzel ML"
+    ],
+    "title": "Multi-omic human pancreatic islet endoplasmic reticulum and cytokine stress response mapping provides type 2 diabetes genetic insights.",
+    "journal": "Cell Metab",
+    "pubdate": "2024 Nov 5",
+    "volume": "36",
+    "pages": "2468-2488.e7"
+  },
+  "veronese_paniagua_2026_iscience_ifih1": {
+    "pmid": "42787837",
+    "doi": "10.1016/j.isci.2026.117560",
+    "title": "Protective IFIH1 variant reduces islet stress and dysfunction in a type 1 diabetes genetic background.",
+    "journal": "iScience",
+    "pubdate": "2026 Oct 16",
+    "authors": [
+      "Veronese-Paniagua DA",
+      "Banks C",
+      "Bradley K"
+    ],
+    "verified_via": "NCBI PubMed esummary live API"
+  },
+  "albanus_2025_cellrep_gse335464": {
+    "pmid": "40737125",
+    "doi": "10.1016/j.celrep.2025.116065",
+    "title": "Integrative single-cell multi-omics profiling of human pancreatic islets identifies T1D-associated genes and regulatory signals.",
+    "journal": "Cell Rep",
+    "pubdate": "2025 Aug 26",
+    "authors": [
+      "D'Oliveira Albanus R",
+      "Zhang X",
+      "Zhao Z",
+      "Taylor HJ"
+    ],
+    "verified_via": "NCBI PubMed esummary live API"
+  },
+  "karasik_2021_nar_gse158044": {
+    "pmid": "33556964",
+    "doi": "10.1093/nar/gkab036",
+    "title": "Activation of the antiviral factor RNase L triggers translation of non-coding mRNA sequences.",
+    "journal": "Nucleic Acids Res",
+    "pubdate": "2021 Jun 21",
+    "authors": [
+      "Karasik A",
+      "Jones GD",
+      "DePass AV",
+      "Guydosh NR"
+    ],
+    "verified_via": "NCBI PubMed esummary live API"
+  },
+  "burgos_morales_2026_sciadv_pxd070471": {
+    "pmid": "42319920",
+    "doi": "10.1126/sciadv.aef5067",
+    "title": "Coxsackievirus B escapes antiviral CD8(+) T cells but triggers robust CD4(+) memory responses.",
+    "journal": "Sci Adv",
+    "pubdate": "2026 Jun 19",
+    "volume": "12",
+    "issue": "25",
+    "pages": "eaef5067",
+    "authors": [
+      "Burgos-Morales O",
+      "Vecchio F",
+      "Samassa F",
+      "Petit M",
+      "Zhou Z",
+      "Brandao B",
+      "Carr\u00e9 A",
+      "Ternette N",
+      "Mallone R"
+    ],
+    "accession": "PXD070471",
+    "verified_via": "PRIDE REST v2 + NCBI PubMed esummary live API"
+  },
+  "anthropic_2026_conjecture26": {
+    "title": "Human cells may religate and translate mRNAs cleaved by the antiviral enzyme RNase L",
+    "series": "Claude Conjectures, Conjecture 26 (version 1, 17 December 2026)",
+    "url": "https://conjectures.claude.com/genome-gazing/26",
+    "verified_via": "Live webpage title check"
+  },
+  "prjna1424588_srr37257150_52": {
+    "accession": "PRJNA1424588",
+    "runs": [
+      "SRR37257150",
+      "SRR37257151",
+      "SRR37257152"
+    ],
+    "biosamples": [
+      "SAMN55390449",
+      "SAMN55390448",
+      "SAMN55390447"
+    ],
+    "description": "Oxford Nanopore direct RNA sequencing of A549 cells under normoxia (20% O2) and hypoxia with IFN-gamma stimulation (normoxic IFN-gamma-stimulated comparator arm)",
+    "verified_via": "NCBI SRA/BioSample live check"
+  },
+  "thomaidou_2021_diabetes_gse167223": {
+    "pmid": "34554924",
+    "doi": "10.2337/db20-1122",
+    "title": "Long RNA Sequencing and Ribosome Profiling of Inflamed \u03b2-Cells Reveal an Extensive Translatome Landscape.",
+    "journal": "Diabetes",
+    "pubdate": "2021 Oct",
+    "volume": "70",
+    "issue": "10",
+    "pages": "2299-2312",
+    "authors": [
+      "Thomaidou S",
+      "Slieker RC",
+      "van der Slik AR",
+      "Boom J",
+      "Mulder F",
+      "Munoz-Garcia A",
+      "Koeleman BPC",
+      "Zaldumbide A"
+    ],
+    "accession": "GSE167223;PRJNA703954",
+    "verified_via": "NCBI PubMed esummary live API"
+  }
+}

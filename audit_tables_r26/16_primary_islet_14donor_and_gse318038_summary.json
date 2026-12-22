@@ -1,0 +1,185 @@
+{
+  "title": "14-Donor Primary Human Islet Non-Viral Specificity Matrix (36 Paired-End Libraries) + GSE318038 Isogenic IFIH1 SC-Islet Two-Key Lock",
+  "studies_nonviral": [
+    "GSE152615 (4 donors, BFA ER/Golgi, PMID:32820009; pooled XBP1s 47.21% [1707/(1707+1909)], unweighted donor mean 47.90%)",
+    "GSE251911 (4 donors, Thapsigargin UPR + IL-1beta + IFN-gamma, PMID:39383866)",
+    "GSE148058 (6 donors, 18h Type I IFN-alpha, PMID:32444635; XBP1u_left/right restored in Table 15)"
+  ],
+  "pooled_14donors_36libs": {
+    "n_donors": 14,
+    "n_libraries": 36,
+    "total_pairs": 3031783372,
+    "stressed_18libs": {
+      "n_libs": 18,
+      "total_pairs": 1474445433,
+      "ins_cov298": 5517278,
+      "six_ins": 2,
+      "six_ins_per_100k": 0.0362,
+      "rphk_circAA": 5
+    },
+    "control_18libs": {
+      "n_libs": 18,
+      "total_pairs": 1557337939,
+      "ins_cov298": 7390245,
+      "six_ins": 8,
+      "six_ins_per_100k": 0.1083,
+      "rphk_circAA": 2
+    },
+    "six_ins_rate_ratio_stressed_vs_ctrl": 0.335,
+    "six_ins_zero_mismatch_reads_across_all_36_libs": 0,
+    "ins_3utr_snp_note": "All 10 baseline 6INS calls across the 36 libraries carry mm=1 specifically at common human INS 3'-UTR variants at 0-based offsets 400 and 413 (9 CC, 1 TA vs CA reference). Under mm<=1, CA and CC alleles are detected while TA alleles on [*,391) joins are excluded; thus 2 vs 8 remains a descriptive comparison of retained reads without assuming allele exclusion cancels across TA/TA donors.",
+    "n_sample_sets_note": "4 + 4 + 6 = 14 sample sets/preparations across three studies (cross-study donor identity not asserted)"
+  },
+  "gse148058_18h_ifna": {
+    "ctrl_18h": {
+      "n_runs": 6,
+      "total_pairs": 750229983,
+      "ins_cov298": 3971161,
+      "six_ins": 2,
+      "six_ins_mm0": 0,
+      "isl_intact": 27282174,
+      "isl_delAA": 7,
+      "isl_delAB": 13,
+      "rphk_intact": 46667484,
+      "rphk_delAA": 77,
+      "rphk_circAA": 1,
+      "OAS1": 6478,
+      "ISG15": 9940
+    },
+    "ifna_18h": {
+      "n_runs": 6,
+      "total_pairs": 722291527,
+      "ins_cov298": 3275775,
+      "six_ins": 1,
+      "six_ins_mm0": 0,
+      "isl_intact": 22148055,
+      "isl_delAA": 13,
+      "isl_delAB": 9,
+      "rphk_intact": 28942676,
+      "rphk_delAA": 96,
+      "rphk_circAA": 1,
+      "OAS1": 316784,
+      "ISG15": 1301369
+    },
+    "OAS1_fold": 48.9,
+    "ISG15_fold": 130.92,
+    "six_ins_rr": 0.606
+  },
+  "gse318038_ifih1_isogenic_scislets": {
+    "pmid": "42787837",
+    "doi": "10.1016/j.isci.2026.117560",
+    "n_matrices": 32,
+    "n_cells_umi500": 123050,
+    "n_beta_strict": 27999,
+    "n_beta_broad": 37040,
+    "paired_16contrasts_946T_vs_627X_beta_strict": {
+      "IFIH1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 3.33,
+        "median_ratio": 5.68,
+        "max_ratio": 10.57
+      },
+      "OAS1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.09,
+        "median_ratio": 2.13,
+        "max_ratio": 6.66
+      },
+      "OAS2": {
+        "n_946T_gt_627X": 15,
+        "n_pairs": 16,
+        "min_ratio": 1.24,
+        "median_ratio": 3.46,
+        "max_ratio": 8.0,
+        "median_ratio_note": "3.46 from full-precision CPM (3.47 from rounded CPM; 3.45 raw counts with 14 higher)"
+      },
+      "OAS3": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 2.83,
+        "median_ratio": 8.25,
+        "max_ratio": 17.99
+      },
+      "OASL": {
+        "n_946T_gt_627X": 14,
+        "n_pairs": 16,
+        "min_ratio": 0.62,
+        "median_ratio": 9.55,
+        "max_ratio": 36.62
+      },
+      "RNASEL": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.16,
+        "median_ratio": 1.77,
+        "max_ratio": 2.55
+      },
+      "ISG15": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 3.39,
+        "median_ratio": 5.95,
+        "max_ratio": 30.75
+      },
+      "STAT1": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.17,
+        "median_ratio": 1.49,
+        "max_ratio": 3.26
+      },
+      "PSMB8": {
+        "n_946T_gt_627X": 16,
+        "n_pairs": 16,
+        "min_ratio": 1.09,
+        "median_ratio": 1.41,
+        "max_ratio": 2.17
+      },
+      "PSMB9": {
+        "n_946T_gt_627X": 15,
+        "n_pairs": 16,
+        "min_ratio": 0.82,
+        "median_ratio": 2.04,
+        "max_ratio": 13.45
+      },
+      "TAP1": {
+        "n_946T_gt_627X": 13,
+        "n_pairs": 16,
+        "min_ratio": 0.86,
+        "median_ratio": 1.53,
+        "max_ratio": 4.22
+      },
+      "INS": {
+        "n_946T_gt_627X": 0,
+        "n_pairs": 16,
+        "min_ratio": 0.21,
+        "median_ratio": 0.39,
+        "max_ratio": 0.5
+      },
+      "RTCB": {
+        "n_946T_gt_627X": 13,
+        "n_pairs": 16,
+        "min_ratio": 0.9,
+        "median_ratio": 1.02,
+        "max_ratio": 1.3
+      }
+    },
+    "polyIC_48h_OAS3_B1_B2": {
+      "B1": [
+        67.4,
+        4.4,
+        15.29
+      ],
+      "B2": [
+        38.8,
+        2.2,
+        17.99
+      ]
+    },
+    "scope_note": "10x Chromium Fixed RNA Profiling (50-bp probe hybridization); cannot directly detect novel internal INS deletions or rnl-circRNAs. Connects T1D causal genetics to upstream OAS1/2/3-RNASEL priming and identifies CH1-064 IFIH1 A946T vs E627* SC-islets as a turnkey Gate 1A native ONT DRS pair.",
+    "proxy_label_note": "27,999 insulin-enriched SC-beta profiles (INS>=50, INS>GCG, INS>SST; published Data S3 calls 16,466 beta profiles). Excluding INS from depth normalization preserves 16/16 higher OAS3 (median 7.95x, range 2.70-17.19x), OAS1 (2.04x), and RNASEL (1.70x). RTCB spans 77.45-116.30 CPM; OAS2 is 15 higher + 1 0/0 tie; single donor genetic background CH1-064."
+  },
+  "modal_compute_usd_total_all_5_engines": 4.3147
+}

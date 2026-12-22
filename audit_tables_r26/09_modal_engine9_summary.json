@@ -1,0 +1,77 @@
+{
+  "n_files": 61,
+  "total_est_usd": 2.7453,
+  "total_1pct_target_psms": 177795,
+  "true_junction_1pct_global_candidates": 1,
+  "true_junction_1pct_subgroup_fdr_confirmed": 0,
+  "true_junction_5pct_global_candidates": 13,
+  "intact_3frame_altorf_posctrl_1pct_hits": 14,
+  "intact_3frame_altorf_unique_peps": [
+    "GTIRPLGRK"
+  ],
+  "circ_decoys_1pct_5pct": [
+    2,
+    18
+  ],
+  "gran_decoys_1pct_5pct": [
+    0,
+    0
+  ],
+  "subgroup_fdr_verdict": "ZERO confirmed junction-spanning peptides across 61 mixed-species Engine 9/9b files (55 human + 6 separate mouse NIT-1 PXD041227 files; 84 total human searches across 63 distinct human files combining prior 29-file linear wave with 21 repeated files [10 MSV000087225, 6 PXD025499, 5 PXD042711], 250,886 summed 1%-spectrum-q human target matches via Sage 0.14.7 with generated reverse decoys; 0:0 granule/INS targets vs decoys at 1%; 1 unverified 5-peak singleton RNL_CIRC candidate GVFLFISVK vs 2 decoys at 1% global spectrum q [subgroup FDR unestimated]; 14/16 positive runs across 8 odd/even sample groups of intact +1-CHGA altORF GTIRPLGRK in PXD045265 as a noncanonical beta-cell reference peptide, without claiming global sensitivity to rare junctions).",
+  "true_junction_1pct_details": [
+    {
+      "cohort": "PXD056070_BetaCell_nuORF_B",
+      "sample_id": "PXD056070_20220502_HLA9-11_DDA_iRT",
+      "condition": "beta_hla",
+      "kind": "RNL_CIRC",
+      "peptide": "GVFLFISVK",
+      "naked": "GVFLFISVK",
+      "il_norm": "GVFLFLSVK",
+      "strictly_novel_286k_il": true,
+      "proteins": "RNL_CIRC|RPL23|126_300|f2|AA",
+      "novel_manifest_entries": "RNL_CIRC|RPL23|126_300|f2|AA",
+      "scannr": "controllerType=0 controllerNumber=1 scan=48418",
+      "charge": 2,
+      "precursor_ppm": 2.97,
+      "fragment_ppm": 5.07,
+      "hyperscore": 22.75,
+      "delta_next": 22.75,
+      "matched_peaks": 5,
+      "longest_b": 1,
+      "longest_y": 2,
+      "matched_intensity_pct": 18.02,
+      "rt": 118.14,
+      "predicted_rt": 0.9,
+      "spectrum_q": 0.002652,
+      "peptide_q": 0.005563,
+      "pass_1pct": true
+    }
+  ],
+  "species_split_audit_r23": {
+    "search_engine": "Sage 0.14.7 (built-in linear discriminant q-value with generated reverse decoys; no Percolator/MSFragger)",
+    "total_mixed_species_searches": 90,
+    "total_mixed_species_unique_files": 69,
+    "total_mixed_species_1pct_psms": 251696,
+    "human_only_searches": 84,
+    "human_only_distinct_files": 63,
+    "human_only_files_with_ge1_psm": 58,
+    "human_only_1pct_psms": 250886,
+    "human_prior_29f_psms": 73901,
+    "human_engine9_21f_psms": 47918,
+    "human_engine9b_34f_psms": 129067,
+    "human_new_wave_55f_psms": 176985,
+    "mouse_pxd041227_nit1_h2kd_files": 6,
+    "mouse_pxd041227_1pct_psms": 810,
+    "mouse_pxd041227_candidate_hits": 0,
+    "pxd042711_shared_between_waves_files": 5,
+    "gtirplgrk_posctrl_note": "14/16 positive LC-MS/MS runs (8/8 IFN-alpha, 6/8 basal) covering all 8 odd/even sample groups in PXD045265; intact WT CHGA +1 altORF",
+    "looser_5pct_q_split": {
+      "rnl_circ_target_vs_decoy": "12:18",
+      "granule_target_vs_decoy": "1:0"
+    },
+    "repeated_files_across_waves": "21 (10 + 6 + 5)"
+  },
+  "search_engine": "Sage (built-in linear discriminant q-value with competitive reverse decoys)",
+  "verdict": "ZERO confirmed junction-spanning peptides across 61 mixed-species Engine 9/9b files (55 human + 6 separate mouse NIT-1 PXD041227 files; 84 total human searches across 63 distinct human files combining prior 29-file linear wave with 21 repeated files [10 MSV000087225, 6 PXD025499, 5 PXD042711], 250,886 summed 1%-spectrum-q human target matches via Sage 0.14.7 with generated reverse decoys; 0:0 granule/INS targets vs decoys at 1%; 1 unverified 5-peak singleton RNL_CIRC candidate GVFLFISVK vs 2 decoys at 1% global spectrum q [subgroup FDR unestimated]; 14/16 positive runs across 8 odd/even sample groups of intact +1-CHGA altORF GTIRPLGRK in PXD045265 as a noncanonical beta-cell reference peptide, without claiming global sensitivity to rare junctions).",
+  "n_files_mixed_species_note": "61 mixed-species files = 55 human (21 Engine 9 + 34 Engine 9b) + 6 mouse NIT-1 (PXD041227, tallied separately)"
+}
