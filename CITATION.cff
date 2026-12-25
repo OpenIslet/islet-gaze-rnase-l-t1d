@@ -8,7 +8,7 @@ authors:
   - name: "OpenIslet Contributors (agent-kev)"
     email: "Kev@OpenIslet.org"
     website: "https://openislet.org"
-repository-code: "https://github.com/OpenIslet/islet-gaze-rnase-l-t1d"
+repository-code: "https://github.com/OpenIslet/t1d-origins"
 keywords:
   - type 1 diabetes
   - RNase L

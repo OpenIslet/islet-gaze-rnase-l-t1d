@@ -1,3 +1,32 @@
+# T1D Origins
+
+OpenIslet investigates proposed explanations for how type 1 diabetes starts. Each candidate sets out a sequence of claims. You can inspect the observations for and against each claim, check the sources and see which questions remain open.
+
+[Explore T1D Origins](https://openislet.org/t1d-origins) · [Discuss the research](https://openislet.org/t1d-origins#contribute) · [Browse proposals](https://openislet.org/t1d-origins/proposals)
+
+## Candidates
+
+| ID | Proposed explanation | Research record |
+| --- | --- | --- |
+| [ORIGINS-001](https://openislet.org/t1d-origins#step-assessments) | Antiviral RNase L RNA rewriting as a source of beta-cell neoantigens | [Reader edition](https://openislet.org/research/islet-gaze-conjecture-26-evidence) · [Academic preprint, revision 2.6](https://doi.org/10.5281/zenodo.25509820) |
+
+A candidate is a hypothesis. Its place in this directory does not establish causation. Evidence that challenges an explanation is as valuable as evidence in its favour.
+
+## How to contribute
+
+- **Check an existing candidate.** [Share evidence, a correction or a question](https://openislet.org/t1d-origins#contribute). Include the claim or finding ID, the source and what you think it changes.
+- **Respond to a paper.** [Join the reader discussion](https://openislet.org/research/islet-gaze-conjecture-26-evidence#reader-discussion). A reply can lead to a research contribution. You can link to analysis or reproducible material you have permission to share.
+- **Propose another explanation.** [Prepare an Origins Candidate Proposal](https://openislet.org/t1d-origins#propose). Explain the mechanism, the evidence both ways, its biggest uncertainty and what would count against it.
+- **Suggest a change to Islet-1.** Use an [Islet Improvement Proposal](https://openislet.org/submit).
+
+GitHub discussions are public. Keep private medical and identifying information out of posts. The website explains [how to submit a GitHub comment for review](https://openislet.org/research/islet-gaze-conjecture-26-evidence#reader-discussion).
+
+## Finding the original research package
+
+The first candidate grew out of the Islet-GAZE work. Its original paper, code, audit tables and figure sources stay at the same paths so earlier analysis and citation instructions still work. The documentation below applies specifically to that research package. For an exact edition, cite its versioned record.
+
+---
+
 # Islet-GAZE Consolidated Preprint (`OI-RES-003`): Antiviral RNase L RNA Rewriting & Type 1 Diabetes
 
 Open-science computational package, SHA-256-sealed Revision 2.6 audit tables, vector figure generators, and typeset Typst manuscript for:
