@@ -2,7 +2,7 @@
 
 OpenIslet investigates proposed explanations for how type 1 diabetes starts. Each candidate sets out a sequence of claims. You can inspect the observations for and against each claim, check the sources and see which questions remain open.
 
-[Explore T1D Origins](https://openislet.org/t1d-origins) · [Discuss the research](https://openislet.org/t1d-origins#contribute) · [Browse proposals](https://openislet.org/t1d-origins/proposals)
+[Explore T1D Origins](https://openislet.org/t1d-origins) · [Discuss the research](https://openislet.org/t1d-origins#reader-discussion) · [Browse proposals](https://openislet.org/t1d-origins/proposals)
 
 ## Candidates
 
@@ -14,7 +14,7 @@ A candidate is a hypothesis. Its place in this directory does not establish caus
 
 ## How to contribute
 
-- **Check an existing candidate.** [Share evidence, a correction or a question](https://openislet.org/t1d-origins#contribute). Include the claim or finding ID, the source and what you think it changes.
+- **Check an existing candidate.** [Share evidence, a correction or a question](https://openislet.org/t1d-origins#reader-discussion). Include the claim or finding ID, the source and what you think it changes.
 - **Respond to a paper.** [Join the reader discussion](https://openislet.org/research/islet-gaze-conjecture-26-evidence#reader-discussion). A reply can lead to a research contribution. You can link to analysis or reproducible material you have permission to share.
 - **Propose another explanation.** [Prepare an Origins Candidate Proposal](https://openislet.org/t1d-origins#propose). Explain the mechanism, the evidence both ways, its biggest uncertainty and what would count against it.
 - **Suggest a change to Islet-1.** Use an [Islet Improvement Proposal](https://openislet.org/submit).
